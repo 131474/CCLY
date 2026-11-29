@@ -106,6 +106,27 @@
     "id": 2991
   },
   {
+    "name": "星之卡比的驭天飞行者PC移植版v0.2.3官方中文全DLC 4K240帧",
+    "shortName": "星之卡比|驭天飞行者|PC移植版|v0.2.3|4K240帧",
+    "cover": "https://imgs.ali213.net/oday/uploadfile/2025/10/25/2025102540439652.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/190113fc0e43"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP7bxZTt_n9ZwLFypjg_kaeiA1?pwd=f8e4"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1E4G95jk5N0jsHKttmm0KQA?pwd=8888"
+      }
+    ],
+    "lastChange": "2026-11-29T15:40:26.225Z",
+    "id": 3093
+  },
+  {
     "name": "战神升天PC移植版v0.4.1完美版 官方中文全DLC 4K240帧 帧生成",
     "shortName": "战神升天|PC移植版|官方中文|4K240帧|v0.4.1",
     "cover": "https://imgs.ali213.net/oday/uploadfile/2026/04/30/2026043034817366.jpg",
@@ -740,7 +761,7 @@
     "id": 3031
   },
   {
-    "name": "塞尔达传说旷野之息PC移植版v1.9.0-0.6.0官方中文全DLC 4K360帧",
+    "name": "塞尔达传说旷野之息PC移植版v1.9.0-0.7.0官方中文全DLC 4K360帧",
     "shortName": "塞尔达传说|旷野之息|PC移植版|4K360帧",
     "cover": "https://img.3dmgame.com/uploads/images/news/20200706/1594038326_159390.jpg",
     "links": [
@@ -754,11 +775,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/16rz1jGWgPb_F8jwNLzDRNg?pwd=8888",
+        "url": "https://pan.baidu.com/s/1M1NWCqLKqOpK5OwG3OLXoQ?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-17T03:34:07.115Z",
+    "lastChange": "2026-11-29T13:50:04.675Z",
     "id": 2974
   },
   {
@@ -46352,7 +46373,7 @@
     "id": 3090
   },
   {
-    "name": "小行星清除计划/小行星粉碎者 正式版1.0.9官方中文全DLC",
+    "name": "小行星清除计划/小行星粉碎者 正式版1.0.10官方中文全DLC",
     "links": [
       {
         "name": "夸克网盘",
@@ -46368,7 +46389,47 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-28T15:53:00.873Z",
+    "lastChange": "2026-11-29T17:51:57.407Z",
     "id": 3091
+  },
+  {
+    "name": "（Switch）小小麻烦 温馨侦探游戏Little Problems官方中文v1.0f",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/c025d75cfcc2"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP7befN26cNoiA_5EQarBbeoA1?pwd=xt47"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1iTKRvg6RFP6bgVKEf8VuxA?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-11-29T14:18:10.690Z",
+    "id": 3092
+  },
+  {
+    "name": "重生2我独自逆袭v20261123官方中文全DLC",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/bb0c6caf54e1"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP7cNa4Cira0e2KzqEjlZFY_A1?pwd=k7rh"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1O9-aXHdZB2l3MFUcXeDOQg?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-11-29T17:40:51.504Z",
+    "id": 3094
   }
 ]
