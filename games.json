@@ -21,8 +21,8 @@
     "id": 3018
   },
   {
-    "name": "GTA6 PC移植版v1.0.2.1+v11.30.03最强启动器N卡+A卡 6倍帧生成 60帧左右",
-    "shortName": "GTA6|PC移植版|v1.0.2.1|6倍帧生成|60帧左右|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+v12.01.02最强启动器N卡+A卡 6倍帧生成 60帧左右",
+    "shortName": "GTA6|PC移植版|v12.01.02|6倍帧生成|60帧左右|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -38,7 +38,7 @@
         "url": "https://pan.baidu.com/s/17tdhtjtMaMCwoE31alvhAQ?pwd=8888"
       }
     ],
-    "lastChange": "2026-12-01T16:28:30.510Z",
+    "lastChange": "2026-12-02T16:15:16.519Z",
     "id": 3081
   },
   {
@@ -64,7 +64,7 @@
     "id": 3089
   },
   {
-    "name": "战锤40K：战争黎明4指挥官版v1.0.2.6938官方中文全DLC",
+    "name": "战锤40K：战争黎明4指挥官版v1.0.2.6938官方中文全DLC+修改器",
     "shortName": "战锤40K|战争黎明4|指挥官版|v1.0.2.6938",
     "cover": "https://shared.st.dl.eccdnx.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796054416",
     "links": [
@@ -82,7 +82,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-01T07:32:16.123Z",
+    "lastChange": "2026-12-02T06:42:51.831Z",
     "id": 3096
   },
   {
@@ -763,7 +763,7 @@
     "id": 3045
   },
   {
-    "name": "宝可梦Pokopia官方中文PC移植版v2.0.1全DLC 4K360帧",
+    "name": "宝可梦Pokopia官方中文PC移植版v2.0.1a全DLC 4K360帧",
     "shortName": "宝可梦Pokopia|PC移植版|4K360帧",
     "cover": "https://q3.itc.cn/q_70/images03/20250912/45ae91014f4c432ebc27651ce32933fb.jpeg",
     "links": [
@@ -781,7 +781,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-11T17:48:30.828Z",
+    "lastChange": "2026-12-02T08:52:20.758Z",
     "id": 3038
   },
   {
@@ -828,7 +828,7 @@
     "id": 2974
   },
   {
-    "name": "塞尔达传说 王国之泪PC移植版v1.4.3-0.4.1官方中文4K240帧 最稳定版",
+    "name": "塞尔达传说 王国之泪PC移植版v1.4.3-0.5.2rc1官方中文4K240帧 最稳定版",
     "shortName": "塞尔达传说|王国之泪|PC移植版|4K240帧",
     "cover": "https://img.3dmgame.com/uploads/images/news/20220914/1663104992_905883.jpg",
     "links": [
@@ -842,11 +842,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1IjquFNaKlqSRP-jvQKZxHQ?pwd=8888",
+        "url": "https://pan.baidu.com/s/1-EopbdepDyEjz3LX0LuDoQ?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-16T14:40:18.682Z",
+    "lastChange": "2026-12-02T16:22:15.337Z",
     "id": 3005
   },
   {
@@ -1629,7 +1629,7 @@
     "id": 2870
   },
   {
-    "name": "（Switch）我的世界 地下城2 Minecraft Dungeons II官方中文v1.1.3.0+1DLC",
+    "name": "（Switch）我的世界 地下城2 Minecraft Dungeons II官方中文v1.2.2.0+1DLC",
     "shortName": "我的世界|地下城2|Switch",
     "cover": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1912410/86cbba83c1aaffa0b0efa4197ce29c2264ea9dc2/header.jpg?t=1790755009",
     "links": [
@@ -1643,11 +1643,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1stVAluR11cB5udRlkbRqvA?pwd=8888",
+        "url": "https://pan.baidu.com/s/1PTXNn3XBppnwV6w-n_m4Gg?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-10-23T08:05:24.669Z",
+    "lastChange": "2026-12-02T04:36:43.838Z",
     "id": 2872
   },
   {
@@ -20273,16 +20273,25 @@
     "id": 1266
   },
   {
-    "name": "王国：两位君主 v2.3.1 豪华中文版 全DLC",
+    "name": "王国：两位君主 豪华版v2.4.6官方中文全DLC+法老之地DLC+原声音乐集",
     "shortName": "王国两位君主",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
       {
         "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/af68cc0772bd"
+        "url": "https://pan.quark.cn/s/1862ea62f70f"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP7q2cO_0EnUhyrlt8WK2XUfA1?pwd=fmew"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1dkYUZ7a46WpXdVVyTaibaA?pwd=8888",
+        "code": "8888"
       }
     ],
-    "lastChange": "2026-04-07T13:16:39.824Z",
+    "lastChange": "2026-12-02T09:41:04.482Z",
     "id": 1267
   },
   {
@@ -32402,23 +32411,23 @@
     "id": 2230
   },
   {
-    "name": "（Switch）小猫咪大城市官方中文本体+1.25.5.22-6878补丁",
+    "name": "（Switch）小猫咪大城市官方中文本体+1.26.11.17_7693补丁",
     "links": [
       {
         "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/4be81553e4bd"
+        "url": "https://pan.quark.cn/s/c4de134ab28b"
       },
       {
         "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VOuC2uFm7LYWwvabcG3Yfq6CA1?pwd=ipkd#"
+        "url": "https://pan.xunlei.com/s/VP7qVx1gFNw1sMgxP4T_6O22A1?pwd=wvq2"
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1P_X15k_BUmZTpGpRxHcI0Q?pwd=8888",
+        "url": "https://pan.baidu.com/s/1IeVeRTohUZ6HNQUZysVfgQ?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-06-03T10:48:52.984Z",
+    "lastChange": "2026-12-02T11:33:26.219Z",
     "id": 2231
   },
   {
@@ -37870,7 +37879,7 @@
     "id": 2563
   },
   {
-    "name": "（Switch）展翅翱翔 Wingspan官方中文v1.8.798+7DLC",
+    "name": "（Switch）展翅翱翔 Wingspan官方中文v1.8.817+8DLC",
     "links": [
       {
         "name": "夸克网盘",
@@ -37882,11 +37891,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/16umRFiB-OxCvHlaJBjQWCQ?pwd=8888",
+        "url": "https://pan.baidu.com/s/1-0eXeZkutHZqAVd_45nddw?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-09-08T07:16:51.537Z",
+    "lastChange": "2026-12-02T10:16:23.606Z",
     "id": 2564
   },
   {
@@ -46494,5 +46503,45 @@
     ],
     "lastChange": "2026-12-01T14:40:31.996Z",
     "id": 3097
+  },
+  {
+    "name": "约翰·卡朋特：毒液突击队豪华版v2026.12.02官方中文全DLC",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/53153261482c"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP7pghzNMM1BggKirNwgMlL2A1?pwd=hw95"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1PtbjIIUJTvGP1jz-BUP6JA?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-02T07:50:52.095Z",
+    "id": 3098
+  },
+  {
+    "name": "（Switch）加菲猫 逃离星期一 Garfield-Escape官方中文本体+v1.03.06升补",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/0ec1b644cca4"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP7rJshZpoKtZ4LfeAUXBky7A1?pwd=5jpr"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1oEbh-TkQh_lf7rbpUVnwGw?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-02T15:20:27.845Z",
+    "id": 3099
   }
 ]
