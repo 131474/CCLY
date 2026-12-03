@@ -108,8 +108,8 @@
     "id": 3101
   },
   {
-    "name": "战锤40K：战争黎明4指挥官版v1.0.3.6968官方中文全DLC+修改器",
-    "shortName": "战锤40K|战争黎明4|指挥官版|v1.0.3.6968",
+    "name": "战锤40K：战争黎明4指挥官版v1.0.3.6981 官方中文全DLC+修改器",
+    "shortName": "战锤40K|战争黎明4|指挥官版|v1.0.3.6981",
     "cover": "https://shared.st.dl.eccdnx.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796054416",
     "links": [
       {
@@ -126,7 +126,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-03T06:29:06.774Z",
+    "lastChange": "2026-12-03T17:35:05.638Z",
     "id": 3096
   },
   {
@@ -1825,8 +1825,8 @@
     "id": 2844
   },
   {
-    "name": "守墓人2豪华版v1.012.9官方中文全DLC",
-    "shortName": "守墓人2|v1.012.9",
+    "name": "守墓人2豪华版v1.013.4官方中文全DLC",
+    "shortName": "守墓人2|v1.013.4",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/8bfd6d4cd1ae84a26860992c4aac8c05458b123c/header_alt_assets_1_schinese.jpg?t=1790131843",
     "links": [
       {
@@ -1843,7 +1843,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-19T09:13:37.506Z",
+    "lastChange": "2026-12-03T17:20:52.391Z",
     "id": 2839
   },
   {
@@ -46587,5 +46587,25 @@
     ],
     "lastChange": "2026-12-02T15:20:27.845Z",
     "id": 3099
+  },
+  {
+    "name": "（Switch）星之侵略者StarVaders官方中文本体+v1.0.3升补",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/41c9a7d2c122"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP7wmf8hUIERkK6dK4vEPO8uA1?pwd=zhue"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1qtx-X8hD8ap6PLemn16QqQ?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-03T16:46:21.433Z",
+    "id": 3102
   }
 ]
