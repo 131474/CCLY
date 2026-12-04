@@ -64,7 +64,7 @@
     "id": 3089
   },
   {
-    "name": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 怪物大师版v1.0.1.0官方中文全DLC（VBS2.0.2一键启动）",
+    "name": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 怪物大师版v1.0.1.0官方中文全DLC（VBS2.0.3一键启动）",
     "shortName": "勇者斗恶龙|怪物仙境4|怪物大师版|虚拟机",
     "cover": "https://shared.st.dl.eccdnx.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1795769522",
     "links": [
@@ -82,7 +82,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-03T06:24:50.455Z",
+    "lastChange": "2026-12-04T09:47:13.811Z",
     "id": 3100
   },
   {
@@ -108,8 +108,8 @@
     "id": 3101
   },
   {
-    "name": "战锤40K：战争黎明4指挥官版v1.0.3.6981 官方中文全DLC+修改器",
-    "shortName": "战锤40K|战争黎明4|指挥官版|v1.0.3.6981",
+    "name": "战锤40K：战争黎明4指挥官版v1.0.4.6984 官方中文全DLC+修改器",
+    "shortName": "战锤40K|战争黎明4|指挥官版|v1.0.4.6984",
     "cover": "https://shared.st.dl.eccdnx.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796054416",
     "links": [
       {
@@ -126,7 +126,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-03T17:35:05.638Z",
+    "lastChange": "2026-12-04T07:26:19.603Z",
     "id": 3096
   },
   {
@@ -174,8 +174,8 @@
     "id": 2899
   },
   {
-    "name": "火焰纹章：万缕千丝PC移植版v1.1.1-0.6.0官方中文全DLC 4K240帧 帧生成",
-    "shortName": "火焰纹章|万缕千丝|PC移植版|4K240帧|v1.1.1-0.2.13",
+    "name": "火焰纹章：万缕千丝PC移植版v1.1.1-0.6.2官方中文全DLC 4K240帧 帧生成",
+    "shortName": "火焰纹章|万缕千丝|PC移植版|4K240帧|v1.1.1-0.6.2",
     "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20260615/2/18/aa34cafb0cd47e41f26fd2d8859d0763.jpg",
     "links": [
       {
@@ -192,7 +192,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-01T15:40:39.084Z",
+    "lastChange": "2026-12-04T15:29:06.349Z",
     "id": 3012
   },
   {
@@ -1563,7 +1563,7 @@
     "id": 2895
   },
   {
-    "name": "冒险家艾略特的千年奇谭 数字豪华版v1.1.0非虚拟机voices38官方中文全DLC+国语配音MOD",
+    "name": "冒险家艾略特的千年奇谭 数字豪华版v1.2.0.0Fix官方中文全DLC+国语配音MOD 去除D加密",
     "shortName": "冒险家艾略特的千年奇谭|非虚拟机|voices38",
     "cover": "https://shared.st.dl.eccdnx.com/store_item_assets/steam/apps/3483510/b92cf9642ddb36bc4e339c388cd0eb83c2183e15/header_schinese.jpg?t=1789463096",
     "links": [
@@ -1577,11 +1577,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1y9JrMDppAzBmGdqM7aFL8A?pwd=8888",
+        "url": "https://pan.baidu.com/s/1U4-K1ZyAFwdgPvsSTTVhvw?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-10-08T04:50:42.602Z",
+    "lastChange": "2026-12-04T07:06:34.977Z",
     "id": 2381
   },
   {
@@ -46607,5 +46607,25 @@
     ],
     "lastChange": "2026-12-03T16:46:21.433Z",
     "id": 3102
+  },
+  {
+    "name": "雷曼：传奇再叙 豪华版v10927033官方中文全DLC+国语配音（VBS2.0.2一键启动）",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/9f9c7916b759"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP7zWld7rl1EOCZLDlJ9EVUsA1?pwd=3p7f"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1aU67VzUWjkb6e8H4egAv2Q?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-04T06:02:17.686Z",
+    "id": 3103
   }
 ]
