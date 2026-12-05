@@ -21,8 +21,8 @@
     "id": 3018
   },
   {
-    "name": "GTA6 PC移植版v1.0.2.1+v12.03.02最强启动器N卡+A卡 6倍帧生成 60帧左右",
-    "shortName": "GTA6|PC移植版|v12.03.02|6倍帧生成|60帧左右|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+v12.04.01最强启动器N卡+A卡 6倍帧生成 60帧左右",
+    "shortName": "GTA6|PC移植版|v12.04.01|6倍帧生成|60帧左右|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -38,7 +38,7 @@
         "url": "https://pan.baidu.com/s/17tdhtjtMaMCwoE31alvhAQ?pwd=8888"
       }
     ],
-    "lastChange": "2026-12-04T17:55:46.859Z",
+    "lastChange": "2026-12-05T05:02:53.612Z",
     "id": 3081
   },
   {
@@ -62,6 +62,49 @@
     ],
     "lastChange": "2026-11-26T03:37:34.704Z",
     "id": 3089
+  },
+  {
+    "name": "咚奇刚：蕉力全开PC移植版v3.2.0-0.5.7官方中文全DLC 4K240帧",
+    "shortName": "咚奇刚蕉力全开|PC移植版|4K240帧|非模拟器|v3.2.0-0.5.7",
+    "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20250403/2/2/7302cfaa29de0d1d8ae43db4f63a3c83.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/5109981a6a43"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP5zqWKo6pVaMNMjy9xHAXmfA1?pwd=dfhh"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1KEPWIntSMMDsG-puk4l9hQ?pwd=8888"
+      }
+    ],
+    "lastChange": "2026-12-05T04:50:10.240Z",
+    "id": 3031
+  },
+  {
+    "name": "宝可梦Pokopia官方中文PC移植版v2.0.1a-0.23.1全DLC 4K360帧",
+    "shortName": "宝可梦Pokopia|PC移植版|4K360帧",
+    "cover": "https://q3.itc.cn/q_70/images03/20250912/45ae91014f4c432ebc27651ce32933fb.jpeg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/4913dde04540"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP6AhqHuykMUD1xKmI0JJkowA1?pwd=tdzy"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1B5G0DvZdcjviYygQoyqKcw?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-05T06:15:21.475Z",
+    "id": 3038
   },
   {
     "name": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 怪物大师版v1.0.1.0官方中文全DLC（VBS2.0.3一键启动）",
@@ -805,49 +848,6 @@
     ],
     "lastChange": "2026-11-13T09:54:37.904Z",
     "id": 3045
-  },
-  {
-    "name": "宝可梦Pokopia官方中文PC移植版v2.0.1a全DLC 4K360帧",
-    "shortName": "宝可梦Pokopia|PC移植版|4K360帧",
-    "cover": "https://q3.itc.cn/q_70/images03/20250912/45ae91014f4c432ebc27651ce32933fb.jpeg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/4913dde04540"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP6AhqHuykMUD1xKmI0JJkowA1?pwd=tdzy"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1f0r4SgBgRoxvmrqj-DXFGQ?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-12-02T08:52:20.758Z",
-    "id": 3038
-  },
-  {
-    "name": "咚奇刚：蕉力全开PC移植版v3.2.0官方中文全DLC 4K240帧 解压即玩",
-    "shortName": "咚奇刚蕉力全开|PC移植版|4K240帧|非模拟器|v3.2.0",
-    "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20250403/2/2/7302cfaa29de0d1d8ae43db4f63a3c83.jpg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/5109981a6a43"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP5zqWKo6pVaMNMjy9xHAXmfA1?pwd=dfhh"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1KEPWIntSMMDsG-puk4l9hQ?pwd=8888"
-      }
-    ],
-    "lastChange": "2026-11-09T10:29:07.593Z",
-    "id": 3031
   },
   {
     "name": "塞尔达传说旷野之息PC移植版v1.9.0-0.7.0官方中文全DLC 4K360帧",
@@ -3122,24 +3122,25 @@
     "id": 1637
   },
   {
-    "name": "歧路旅人0 豪华中文版  v1.0.8.0 非虚拟机 +全DLC 解压即玩",
-    "shortName": "歧路旅人0|非虚拟机|v1.0.8.0",
+    "name": "歧路旅人0豪华版v1.0.9.0官方中文全DLC",
+    "shortName": "歧路旅人0|非虚拟机|v1.0.9.0",
     "cover": "https://img.3dmgame.com/uploads/images/news/20250905/1757032047_874149.jpg",
     "links": [
       {
         "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/8d713ff76643"
+        "url": "https://pan.quark.cn/s/84c4d0231c40"
       },
       {
         "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VOtd2SsWfILwzk6cqpPm3O9CA1?pwd=vaxi#"
+        "url": "https://pan.xunlei.com/s/VP83PTOKuKxWooCzMJGWs2QrA1?pwd=va5v"
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1lrWFfepkP2azAfy1fQOSHw?pwd=8888"
+        "url": "https://pan.baidu.com/s/1MoWE6RpWGs1xqo2-3qtg5Q?pwd=8888",
+        "code": "8888"
       }
     ],
-    "lastChange": "2026-05-27T16:33:00.775Z",
+    "lastChange": "2026-12-05T04:30:36.869Z",
     "id": 1639
   },
   {
