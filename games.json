@@ -2881,25 +2881,25 @@
     "id": 2019
   },
   {
-    "name": "深海迷航2：异星水域  v0.1.1.1.121347 中文联机版 +风灵月影修改器+mod合集",
+    "name": "深海迷航2：异星水域 v0.2.0.1.141370官方中文全DLC+焦油迷航+原声音乐集",
     "shortName": "深海迷航2|中文联机版|v0.10.3.115506",
     "cover": "https://cms-static.58game.com/267/20250717143408/25eae1ab978d41b3a3059a1a1792f2c9.png",
     "links": [
       {
         "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/7c6a836d5f9b"
+        "url": "https://pan.quark.cn/s/73cd77fed76c"
       },
       {
         "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VOxjboNqad1Sge9SLA3t1UA6A1?pwd=gfsv#"
+        "url": "https://pan.xunlei.com/s/VP84H0uXwl-eoSRTGWJl9_5YA1?pwd=4svp"
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1GJdKc8mKHq4kIAR7g0Uonw?pwd=8888",
+        "url": "https://pan.baidu.com/s/10rwKciRPsX9uscbtXL6bBg?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-07-17T10:32:26.267Z",
+    "lastChange": "2026-12-05T08:28:00.651Z",
     "id": 2062
   },
   {
@@ -13116,25 +13116,25 @@
     "id": 706
   },
   {
-    "name": "对马岛之魂导演剪辑版v1053.9.0623.1807官方中文全DLC+FSR帧生成+联机补丁+集成天照烈火全DLC+支持手柄",
+    "name": "对马岛之魂导演剪辑版v1053.9.1110.1020官方中文全DLC+传奇DLC+单独升级补丁",
     "shortName": "对马岛之魂",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
       {
         "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/5ac2948b3232"
+        "url": "https://pan.quark.cn/s/7fe06aaef3e9"
       },
       {
         "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VOxKTL7KK7ejRbGGwL0sAE1eA1?pwd=tnjt#"
+        "url": "https://pan.xunlei.com/s/VP8643fPRscdrV5BQKtEoHf-A1?pwd=aq8x"
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1pXhnCE82wVCplIHSAVwd3Q?pwd=8888",
+        "url": "https://pan.baidu.com/s/1kBzdKh8Fz3oGWrnWsSy8sQ?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-07-12T08:37:59.396Z",
+    "lastChange": "2026-12-05T16:49:36.296Z",
     "id": 707
   },
   {
@@ -46624,5 +46624,25 @@
     ],
     "lastChange": "2026-12-04T06:02:17.686Z",
     "id": 3103
+  },
+  {
+    "name": "严阵以待 豪华版v1.6.1官方中文全DLC+第五道门DLC+原声音乐集",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/3343160d6a50"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP86QTNOg0vnvaxQHwNJPzEFA1?pwd=tdsj"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1_s13o6HElkkOP_3JO0aWLQ?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-05T18:29:46.257Z",
+    "id": 3104
   }
 ]
