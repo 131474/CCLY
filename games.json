@@ -21,8 +21,8 @@
     "id": 3018
   },
   {
-    "name": "GTA6 PC移植版v1.0.2.1+v12.04.01最强启动器N卡+A卡 6倍帧生成 60帧左右",
-    "shortName": "GTA6|PC移植版|v12.04.01|6倍帧生成|60帧左右|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+v1.1.6新神larp中文启动器N卡+A卡 帧生成 80-120帧",
+    "shortName": "GTA6|PC移植版|v1.1.61|larp帧生成|80-120帧|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -38,7 +38,7 @@
         "url": "https://pan.baidu.com/s/17tdhtjtMaMCwoE31alvhAQ?pwd=8888"
       }
     ],
-    "lastChange": "2026-12-05T05:02:53.612Z",
+    "lastChange": "2026-12-06T05:00:12.767Z",
     "id": 3081
   },
   {
@@ -64,6 +64,28 @@
     "id": 3089
   },
   {
+    "name": "超级马里奥兄弟惊奇PC移植版v1.2.1-1.0.0官方中文全DLC 4K240帧 帧生成",
+    "shortName": "马里奥兄弟惊奇|PC移植版|v1.2.1-1.0.0|4K240帧",
+    "cover": "https://imgs.ali213.net/oday/uploadfile/2023/12/12/2023121211150604.png",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/f1dbdac48a3e"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP88m7flpi5L--o3cAx4EJMMA1?pwd=9e38"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1wpfBYAcDU91Y4vMtGMyLkA?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-06T05:18:58.545Z",
+    "id": 3105
+  },
+  {
     "name": "咚奇刚：蕉力全开PC移植版v3.2.0-0.5.7官方中文全DLC 4K240帧 8倍帧生成",
     "shortName": "咚奇刚蕉力全开|PC移植版|4K240帧|8倍帧生成|v3.2.0-0.5.7",
     "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20250403/2/2/7302cfaa29de0d1d8ae43db4f63a3c83.jpg",
@@ -83,6 +105,28 @@
     ],
     "lastChange": "2026-12-05T06:28:35.451Z",
     "id": 3031
+  },
+  {
+    "name": "星之卡比新星同盟PC移植版v4.0.0-1.0.4官方中文全DLC 4K240帧 帧生成",
+    "shortName": "星之卡比|新星同盟|PC移植版|v1.0.0",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180528/1527500418_571428.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/79e60dfcf0eb"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP88kpO3puUWqgtyOuLlhekMA1?pwd=4vuy"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/10W0ku7sGW33ZXRqyMwar0w?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-06T05:13:05.642Z",
+    "id": 3087
   },
   {
     "name": "宝可梦Pokopia官方中文PC移植版v2.0.1a-0.23.1全DLC 4K360帧",
@@ -343,28 +387,6 @@
     ],
     "lastChange": "2026-11-25T16:17:30.516Z",
     "id": 3088
-  },
-  {
-    "name": "星之卡比新星同盟PC移植版v1.0.0全DLC 4K240帧",
-    "shortName": "星之卡比|新星同盟|PC移植版|v1.0.0",
-    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180528/1527500418_571428.jpg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/e094c548c0f9"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP7ISyqWgz095MmOv5R7Pr8AA1?pwd=mmhm"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1NALEJclT5BCnRXactXqaHw?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-11-25T16:10:59.222Z",
-    "id": 3087
   },
   {
     "name": "火焰纹章：结合PC移植版v2.0.0官方中文全DLC 4K240帧",
