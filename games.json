@@ -21,8 +21,8 @@
     "id": 3018
   },
   {
-    "name": "GTA6 PC移植版v1.0.2.1+v1.1.11新神larp中文启动器N卡+A卡 帧生成 80-120帧",
-    "shortName": "GTA6|PC移植版|v1.1.11|larp帧生成|80-120帧|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+v1.2.3新神larp中文启动器N卡+A卡 帧生成 80-120帧",
+    "shortName": "GTA6|PC移植版|v1.2.3|larp帧生成|80-120帧|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -38,7 +38,7 @@
         "url": "https://pan.baidu.com/s/17tdhtjtMaMCwoE31alvhAQ?pwd=8888"
       }
     ],
-    "lastChange": "2026-12-06T15:55:41.725Z",
+    "lastChange": "2026-12-07T06:34:43.703Z",
     "id": 3081
   },
   {
@@ -84,6 +84,28 @@
     ],
     "lastChange": "2026-12-06T15:35:50.545Z",
     "id": 3072
+  },
+  {
+    "name": "进击的巨人3豪华版v1.0.0.0官方中文全DLC+预购奖励",
+    "shortName": "进击的巨人3|豪华版|v1.0.0.0",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20260804/1785805440_885415.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/1dd001f9cfb8"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP8ED65Fc6WQS_3xbAXwtmlGA1?pwd=89ky"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1xBcAlk7DXIh6VCfKrS2Kgw?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-07T06:38:55.350Z",
+    "id": 3107
   },
   {
     "name": "塞尔达传说旷野之息PC移植版v1.9.0-0.7.0官方中文全DLC 4K360帧",
