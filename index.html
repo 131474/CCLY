@@ -36,10 +36,8 @@
     <link rel="preconnect" href="https://www.switch520.org">
     <link rel="preconnect" href="https://img1.dancihu.com">
     <link rel="preconnect" href="https://via.placeholder.com">
-    <link rel="preconnect" href="https://wtuwmjhcrwtxoxvuredq.supabase.co">
     
     <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; }
@@ -193,7 +191,6 @@
             visibility: hidden; 
             pointer-events: none;
             transition: opacity 0.25s ease, visibility 0.25s ease; 
-            /* 强制开启 GPU 渲染，避免移动端重排闪烁 */
             transform: translateZ(0);
             -webkit-backface-visibility: hidden;
             backface-visibility: hidden;
@@ -246,11 +243,6 @@
         .modal-game-card:hover { border-color: #4797cf; box-shadow: 0 6px 14px rgba(30, 100, 160, 0.1); }
         .game-title-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.8rem; }
         .game-name { font-weight: 600; font-size: 1.05rem; color: #134b66; word-break: break-word; flex: 1; min-width: 0; }
-        .game-stats { display: flex; gap: 0.8rem; align-items: center; margin-top: 0.3rem; font-size: 0.85rem; color: #666; }
-        .stat-item { display: inline-flex; align-items: center; gap: 0.2rem; }
-        .like-btn { cursor: pointer; background: none; border: none; font-size: 0.9rem; color: #e74c3c; display: inline-flex; align-items: center; gap: 0.2rem; padding: 0.1rem 0.3rem; border-radius: 20px; transition: 0.1s; }
-        .like-btn.liked { opacity: 0.6; cursor: default; filter: grayscale(0.3); }
-        .like-btn:hover:not(.liked) { transform: scale(1.05); background: rgba(231, 76, 60, 0.1); }
         .update-date-badge { font-size: 0.85rem; color: #0077ff; background: rgba(0, 119, 255, 0.1); padding: 0.2rem 0.8rem; border-radius: 20px; white-space: nowrap; flex-shrink: 0; }
         
         .modal-qr-group { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin-top: 0.5rem; }
@@ -262,6 +254,17 @@
         .netdisk-icon-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; font-weight: bold; color: white; text-transform: uppercase; background-color: #888; border-radius: 12px; }
         .qr-label { font-size: 0.85rem; font-weight: 600; color: #2c5a78; background: rgba(100, 170, 240, 0.08); padding: 0.25rem 0.6rem; border-radius: 30px; text-align: center; line-height: 1.3; white-space: nowrap; letter-spacing: 0.5px; transition: all 0.2s; text-shadow: none; }
         .modal-qr-item:hover .qr-label { background: rgba(100, 170, 240, 0.2); transform: scale(1.02); color: #1a4d6b; }
+        
+        /* ==== 优化：红字调大，更清晰 ==== */
+        .special-promo-text { 
+            color: #ff0000; 
+            font-size: 0.9rem; /* 电脑端字号变大 */
+            font-weight: 800; /* 加粗 */
+            text-align: center; 
+            line-height: 1.3; 
+            margin-top: 4px; 
+            letter-spacing: 1px; /* 稍微加点字间距，更清晰 */
+        }
         
         .pagination { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1rem; padding-top: 0.8rem; border-top: 1px solid rgba(70, 150, 230, 0.2); }
         .page-btn { background: rgba(170, 215, 255, 0.7); border: 1px solid #6ba6d9; color: #1a5777; width: 40px; height: 40px; border-radius: 40px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: 500; cursor: pointer; transition: 0.2s; }
@@ -396,7 +399,6 @@
             .game-title-row { flex-direction: column; align-items: flex-start; }
             .update-date-badge { align-self: flex-end; margin-top: 0.2rem; }
             .game-name { width: 100%; } 
-            .game-stats { width: 100%; justify-content: flex-start; }
             .sort-buttons { flex-wrap: wrap; gap: 0.5rem; }
             .header-right { flex-direction: column; width: 100%; gap: 0.5rem; }
             .library-btn-group { width: 100%; }
@@ -407,6 +409,14 @@
             .qr-label { font-size: clamp(0.75rem, 3vw, 0.85rem); padding: 0.2rem 0.5rem; white-space: nowrap; max-width: 85px; }
             .netdisk-icon-fallback { font-size: 1.4rem; }
             .zoom-red-notice { font-size: 0.75rem; padding: 4px 10px; }
+            
+            /* 手机端红字尺寸稍微放大，避免看不清 */
+            .special-promo-text { 
+                font-size: 0.75rem; 
+                margin-top: 2px; 
+                line-height: 1.2; 
+                letter-spacing: 0; 
+            } 
         }
         
         @media (min-width: 500px) and (max-width: 768px) {
@@ -460,11 +470,6 @@
 
         .mobile-game-qr .qr-code-box { width: 110px; height: 110px; }
         @media (max-width: 768px) { .mobile-game-qr .qr-code-box { width: 100%; } }
-        .sort-buttons { display: flex; gap: 0.8rem; align-items: center; margin-right: 1rem; }
-        .sort-btn { background: rgba(200,225,255,0.7); border: 1px solid #6ba6d9; border-radius: 30px; padding: 0.4rem 1rem; font-size: 0.85rem; font-weight: 600; color: #134b66; cursor: pointer; transition: all 0.2s; display: inline-flex; align-items: center; gap: 0.4rem; }
-        .sort-btn:hover, .sort-btn.active { background: #4797cf; color: white; border-color: #2d7eb3; }
-        .like-toast { position: fixed; background: rgba(0,0,0,0.7); color: #ffdd99; padding: 4px 10px; border-radius: 20px; font-size: 12px; white-space: nowrap; pointer-events: none; z-index: 10000; animation: floatUp 0.8s ease-out forwards; }
-        @keyframes floatUp { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-30px); } }
         
         .zoom-modal-overlay { 
             position: fixed; top: 0; left: 0; width: 100%; height: 100%; 
@@ -608,10 +613,6 @@
     <div class="modal-container">
         <div class="modal-header">
             <div class="modal-title">游戏库一览 <span class="result-count" id="libraryCount">0</span></div>
-            <div class="sort-buttons" id="sortButtons">
-                <button class="sort-btn" data-sort="popularity">🔥 热度</button>
-                <button class="sort-btn" data-sort="time">🕒 更新时间</button>
-            </div>
             <div class="modal-close" id="closeLibraryModalBtn">✕</div>
         </div>
         <div class="download-tip" id="libraryDownloadTip">点击图标可下载，手机端可直接跳转至下载链接</div>
@@ -628,10 +629,6 @@
     <div class="modal-container">
         <div class="modal-header">
             <div class="modal-title" id="modalTitle"><span>📋 查询结果</span></div>
-            <div class="sort-buttons" id="searchSortButtons" style="display:none;">
-                <button class="sort-btn" data-sort="popularity">🔥 热度</button>
-                <button class="sort-btn" data-sort="time">🕒 更新时间</button>
-            </div>
             <div class="modal-close" id="closeModalBtn">✕</div>
         </div>
         <div class="download-tip" id="download-tip">点击图标可下载，手机端可直接跳转至下载链接</div>
@@ -670,7 +667,8 @@
                     <button id="copyDirectBtn" style="background: #4797cf; border: none; color: white; padding: 0.3rem 1.2rem; border-radius: 30px; font-size: 0.9rem; cursor: pointer;">复制链接至剪切板</button>
                 </div>
             </div>
-            <div class="zoom-red-notice">任意网盘使用新手机号（没注册过的）注册并转存可以免费扩容1TB，并且当天下载不限速</div>
+            
+            <div class="zoom-red-notice">任意网盘使用新手机号（没注册过的，最好是新设备）注册并转存可以免费扩容1TB，并且当天下载不限速</div>
         </div>
     </div>
 </div>
@@ -683,35 +681,12 @@
 </div>
 
 <script>
-    function formatNumber(num) {
-        if (num === undefined || num === null) { return '0'; }
-        if (num >= 10000) { return (num / 10000).toFixed(2) + 'W'; }
-        else if (num >= 1000) { return (num / 1000).toFixed(2) + 'K'; }
-        else { return num.toString(); }
-    }
-
     window.__DEFAULT_GAMES__ = [
         { "id": 1, "name": "极限竞速：地平线6中文v354.221 全DLC+免登录离线补丁+ v3版防闪退补丁+序章闪退补丁+联机补丁", "shortName": "极限竞速|地平线6|免登录+联机", "cover": "https://img.3dmgame.com/uploads/images/news/20260123/1769128063_397595_jpg_r.jpg", "links": [{ "name": "夸克网盘", "url": "https://pan.quark.cn/s/1979ab102806" }] },
         { "id": 2, "name": "深海迷航2：异星水域 v0.10.0-113109  中文联机版 +单独联机补丁", "shortName": "深海迷航2|中文联机版|v0.10.0", "cover": "https://cms-static.58game.com/267/20250717143408/25eae1ab978d41b3a3059a1a1792f2c9.png", "links": [{ "name": "夸克网盘", "url": "https://pan.quark.cn/s/61fb54b8354b" }] },
         { "id": 3, "name": "剑星 v1.4.1Fix2  voice38版  豪华中文全DLC （解压即玩版，非虚拟机，解除D加密）", "shortName": "剑星|非虚拟机|v1.4.1Fix2", "cover": "https://ts4.tc.mm.bing.net/th/id/OIP-C.15yD-X-Ui5U9frL01BrmBQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3", "links": [{ "name": "夸克网盘", "url": "https://pan.quark.cn/s/3533676829bf" }] },
         { "id": 4, "name": "（Switch）塞尔达传说 天空之剑HD中文v1.0.1升补 +金手指", "shortName": "天空之剑", "cover": "https://img.3dmgame.com/uploads/images/news/20210218/1613607140_288119.jpg", "links": [{ "name": "夸克网盘", "url": "https://pan.quark.cn/s/2bd9762838e3" }] }
     ];
-
-    const SUPABASE_URL = 'https://wtuwmjhcrwtxoxvuredq.supabase.co';
-    const SUPABASE_ANON_KEY = 'sb_publishable_R3HIL4q-fCemZ3hQ2Gtl5g_-pzpJ0YP';
-    
-    let supabaseReady = false;
-    function getSupabaseClient() {
-        if (window._supabaseClient) return window._supabaseClient;
-        if (typeof window.supabase !== 'undefined' && window.supabase.createClient) {
-            try {
-                window._supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-                supabaseReady = true;
-                return window._supabaseClient;
-            } catch(e) { return null; }
-        }
-        return null;
-    }
 
     let gameDB = [];
     let dataLoaded = false;
@@ -725,126 +700,8 @@
     let totalLibraryPages = 1;
     let totalGames = 0;
     const CACHE_GAMES_KEY = 'cached_games_data';
-    const POPULARITY_CACHE_KEY = 'game_stats_cache_v2';
-    const LIKED_KEY = 'game_liked_v2';
-    let localStats = {};
-    let likedGameIds = new Set();
-    let sortType = 'time';           
-    let currentSearchSort = 'time'; 
 
-    let cloudQueue = [];
-    function queueCloudAction(action) { cloudQueue.push(action); }
-    function loadQueueFromStorage() { cloudQueue = []; }
-    async function processCloudQueue() {
-        if (!cloudQueue.length || !supabaseReady) return;
-        const client = getSupabaseClient();
-        if (!client) return;
-        const newQueue = [];
-        for (const action of cloudQueue) {
-            try {
-                if (action.type === 'click') await client.rpc('increment_clicks', { p_game_id: action.gameId });
-                else if (action.type === 'like') await client.rpc('increment_likes', { p_game_id: action.gameId });
-            } catch(e) { newQueue.push(action); }
-        }
-        cloudQueue = newQueue;
-    }
-
-    function loadLikedGames() {
-        const stored = localStorage.getItem(LIKED_KEY);
-        if (stored) { try { const arr = JSON.parse(stored); likedGameIds = new Set(arr); } catch(e) {} }
-    }
-    function saveLikedGames() { localStorage.setItem(LIKED_KEY, JSON.stringify([...likedGameIds])); }
-    function isLiked(gameId) { return likedGameIds.has(gameId); }
-    function markLiked(gameId) { likedGameIds.add(gameId); saveLikedGames(); }
     function escapeHtml(str) { if (!str) return ''; return str.replace(/[&<>]/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;' }[m])); }
-
-    function loadStatsFromLocal() {
-        const stored = localStorage.getItem(POPULARITY_CACHE_KEY);
-        if (stored) { try { localStats = JSON.parse(stored); } catch(e) {} }
-        if (!localStats) localStats = {};
-    }
-    function saveStatsToLocal() { localStorage.setItem(POPULARITY_CACHE_KEY, JSON.stringify(localStats)); }
-    function getGameClicks(gameId) { return localStats[gameId]?.clicks || 0; }
-    function getGameLikes(gameId) { return localStats[gameId]?.likes || 0; }
-
-    async function incrementClicks(gameId, cardElement) {
-        if (!localStats[gameId]) localStats[gameId] = { clicks: 0, likes: 0 };
-        localStats[gameId].clicks++;
-        saveStatsToLocal();
-        if (cardElement) {
-            const clicksSpan = cardElement.querySelector('.stat-item:first-child');
-            if (clicksSpan) clicksSpan.innerText = `🔥 ${formatNumber(localStats[gameId].clicks)}`;
-        }
-        const client = getSupabaseClient();
-        if (client && supabaseReady) {
-            try { await client.rpc('increment_clicks', { p_game_id: gameId }); }
-            catch(e) { queueCloudAction({ type: 'click', gameId }); }
-        } else { queueCloudAction({ type: 'click', gameId }); }
-    }
-
-    async function incrementLikes(gameId, buttonElement) {
-        if (isLiked(gameId)) return false;
-        if (!localStats[gameId]) localStats[gameId] = { clicks: 0, likes: 0 };
-        localStats[gameId].likes++;
-        saveStatsToLocal();
-        markLiked(gameId);
-        if (buttonElement) {
-            buttonElement.classList.add('liked'); buttonElement.disabled = true;
-            const span = buttonElement.querySelector('.like-count');
-            if (span) span.innerText = formatNumber(localStats[gameId].likes);
-            showLikeToastNearButton(buttonElement);
-        }
-        const client = getSupabaseClient();
-        if (client && supabaseReady) {
-            try { await client.rpc('increment_likes', { p_game_id: gameId }); }
-            catch(e) { queueCloudAction({ type: 'like', gameId }); }
-        } else { queueCloudAction({ type: 'like', gameId }); }
-        return true;
-    }
-
-    function showLikeToastNearButton(btn) {
-        const rect = btn.getBoundingClientRect();
-        const toast = document.createElement('div'); toast.className = 'like-toast';
-        toast.textContent = '这个游戏确实很好玩';
-        toast.style.left = rect.left + rect.width/2 + 'px'; toast.style.top = rect.top - 10 + 'px';
-        toast.style.transform = 'translateX(-50%)'; document.body.appendChild(toast);
-        setTimeout(() => { if (toast.parentNode) toast.parentNode.removeChild(toast); }, 800);
-    }
-
-    async function fetchStatsFromCloud() {
-        const client = getSupabaseClient();
-        if (!client || !supabaseReady) return;
-        try {
-            let allData = [];
-            let rangeStart = 0;
-            const batchSize = 1000;
-            let fetchMore = true;
-            while (fetchMore) {
-                const { data, error } = await client
-                    .from('game_stats')
-                    .select('game_id, clicks, likes')
-                    .range(rangeStart, rangeStart + batchSize - 1);
-                if (error) throw error;
-                if (data && data.length > 0) {
-                    allData = allData.concat(data);
-                    rangeStart += batchSize;
-                    if (data.length < batchSize) fetchMore = false;
-                } else { fetchMore = false; }
-            }
-            if (allData.length > 0) {
-                for (const row of allData) {
-                    const gid = row.game_id;
-                    if (!localStats[gid]) localStats[gid] = { clicks: 0, likes: 0 };
-                    localStats[gid].clicks = Math.max(localStats[gid].clicks || 0, row.clicks);
-                    localStats[gid].likes = Math.max(localStats[gid].likes || 0, row.likes);
-                }
-                saveStatsToLocal();
-                await processCloudQueue();
-            }
-            if (document.getElementById('libraryModal').classList.contains('show')) renderLibraryPage(currentLibraryPage);
-            if (currentMode === 'game' && gameTotalCount > 0) loadGamePage(gameCurrentPage);
-        } catch(e) { console.warn('☁️ 获取云端热度失败:', e); }
-    }
 
     function getGameChangeDate(game) {
         if (game.lastChange) {
@@ -864,14 +721,9 @@
     function buildSortedGames() {
         const gamesWithMeta = gameDB.map(game => {
             const ts = getGameChangeTimestamp(game);
-            const clicks = getGameClicks(game.id);
-            return { game, changeTime: ts, clicks };
+            return { game, changeTime: ts };
         });
-        if (sortType === 'time') {
-            gamesWithMeta.sort((a, b) => b.changeTime - a.changeTime || a.game.name.localeCompare(b.game.name, 'zh'));
-        } else {
-            gamesWithMeta.sort((a, b) => b.clicks - a.clicks || b.changeTime - a.changeTime || a.game.name.localeCompare(b.game.name, 'zh'));
-        }
+        gamesWithMeta.sort((a, b) => b.changeTime - a.changeTime || a.game.name.localeCompare(b.game.name, 'zh'));
         return gamesWithMeta.map(item => item.game);
     }
 
@@ -889,13 +741,7 @@
 
     function sortSearchResults(games) {
         return [...games].sort((a, b) => {
-            if (currentSearchSort === 'time') {
-                return getGameChangeTimestamp(b) - getGameChangeTimestamp(a);
-            } else {
-                const clicksA = getGameClicks(a.id);
-                const clicksB = getGameClicks(b.id);
-                return clicksB - clicksA || getGameChangeTimestamp(b) - getGameChangeTimestamp(a);
-            }
+            return getGameChangeTimestamp(b) - getGameChangeTimestamp(a);
         });
     }
 
@@ -913,7 +759,6 @@
     async function loadGamePage(page) {
         const modalBody = document.getElementById('modalBody');
         const modalTitle = document.getElementById('modalTitle');
-        const searchSortDiv = document.getElementById('searchSortButtons');
         modalBody.innerHTML = `<div style="text-align:center;padding:2rem;"><div class="loading-spinner"></div>加载游戏...</div>`;
         const res = await mockBackendAPI(currentGameQuery, page);
         gameCurrentPage = res.page;
@@ -929,14 +774,11 @@
             }
         }
         attachQrZoom();
-        attachSearchLikeEvents();
         document.getElementById('pageInfo').innerText = `第 ${gameCurrentPage}/${gameTotalPages} 页 (共${gameTotalCount}个)`;
         document.getElementById('prevPage').disabled = gameCurrentPage <= 1;
         document.getElementById('nextPage').disabled = gameCurrentPage >= gameTotalPages;
         document.getElementById('pagination').style.display = 'flex';
         document.getElementById('download-tip').style.display = 'flex';
-        searchSortDiv.style.display = 'flex';
-        updateSearchSortButtonsUI();
         modalBody.scrollTop = 0;
     }
 
@@ -944,45 +786,31 @@
         if (!games.length) return '<div class="empty-modal-msg">🔍 未找到游戏</div>';
         let html = '';
         games.forEach((game, idx) => {
-            const clicks = getGameClicks(game.id);
-            const likes = getGameLikes(game.id);
-            const liked = isLiked(game.id);
             html += `<div class="modal-game-card" data-game-id="${game.id}" data-game-name="${escapeHtml(game.name)}">
                         <div class="game-title-row">🎮 ${escapeHtml(game.name)}</div>
-                        <div class="game-stats">
-                            <span class="stat-item">🔥 ${formatNumber(clicks)}</span>
-                            <button class="like-btn stat-item ${liked ? 'liked' : ''}" data-game-id="${game.id}" ${liked ? 'disabled' : ''}>👍 <span class="like-count">${formatNumber(likes)}</span></button>
-                        </div>
                         <div class="modal-qr-group">`;
             game.links.forEach((link, linkIdx) => {
                 let shortName = '';
                 if (link.name === '夸克网盘') shortName = '夸克';
                 else if (link.name === '迅雷网盘') shortName = '迅雷';
                 else if (link.name === '百度网盘') shortName = '百度';
-                else if (link.name === 'UC网盘') shortName = 'UC';
+                else if (link.name === '中国移动网盘') shortName = '移动';
                 else shortName = '网盘';
+                
+                let promoHtml = '';
+                if (link.name === '中国移动网盘') {
+                    promoHtml = `<div class="special-promo-text"><div>不限速</div><div>无需会员</div></div>`;
+                }
+
                 html += `<div class="modal-qr-item" data-link="${escapeHtml(link.url)}" data-platform="${escapeHtml(link.name)}">
                             <div class="qr-code-box" id="qr-${idx}-${linkIdx}"></div>
                             <div class="qr-label">${shortName}</div>
+                            ${promoHtml}
                          </div>`;
             });
             html += `</div></div>`;
         });
         return html;
-    }
-
-    function attachSearchLikeEvents() {
-        document.querySelectorAll('#modalBody .like-btn').forEach(btn => {
-            if (btn.classList.contains('liked')) return;
-            btn.removeEventListener('click', searchLikeHandler);
-            btn.addEventListener('click', searchLikeHandler);
-        });
-    }
-    function searchLikeHandler(e) {
-        e.stopPropagation();
-        const btn = e.currentTarget;
-        const gameId = btn.getAttribute('data-game-id');
-        if (gameId && !btn.classList.contains('liked')) incrementLikes(parseInt(gameId), btn);
     }
 
     function generateQRCode(container, text, platform) {
@@ -997,28 +825,36 @@
             case '夸克网盘': iconUrl = 'https://www.steamck.com/images/quark.png'; fallbackText = '夸'; fallbackBg = '#00a8ff'; break;
             case '迅雷网盘': iconUrl = 'https://www.steamck.com/images/xunlei.png'; fallbackText = '迅'; fallbackBg = '#e92e2e'; isXunlei = true; break;
             case '百度网盘': iconUrl = 'https://www.steamck.com/images/baidu.png'; fallbackText = '百'; fallbackBg = '#1e6aff'; break;
-            case 'UC网盘': iconUrl = 'https://www.steamck.com/images/uc.png'; fallbackText = 'UC'; fallbackBg = '#ff6b00'; break;
+            case '中国移动网盘': iconUrl = 'https://www.steamck.com/images/yun.png'; fallbackText = '移'; fallbackBg = '#0085d0'; break;
             default: iconUrl = ''; fallbackText = '盘'; fallbackBg = '#888';
         }
-        img.src = iconUrl;
-        img.alt = platform;
-        img.style.width = '100%';
-        img.style.height = '100%';
-        img.style.objectFit = 'cover';
-        img.style.objectPosition = 'center';
-        img.loading = 'eager';
-        img.decoding = 'async';
-        img.onerror = function() {
-            this.onerror = null;
+        if (iconUrl) {
+            img.src = iconUrl;
+            img.alt = platform;
+            img.style.width = '100%';
+            img.style.height = '100%';
+            img.style.objectFit = 'cover';
+            img.style.objectPosition = 'center';
+            img.loading = 'eager';
+            img.decoding = 'async';
+            img.onerror = function() {
+                this.onerror = null;
+                const fallbackDiv = document.createElement('div');
+                fallbackDiv.className = 'netdisk-icon-fallback';
+                fallbackDiv.textContent = fallbackText;
+                fallbackDiv.style.backgroundColor = fallbackBg;
+                container.innerHTML = '';
+                container.appendChild(fallbackDiv);
+                if (isXunlei) container.classList.add('xunlei-box');
+            };
+            container.appendChild(img);
+        } else {
             const fallbackDiv = document.createElement('div');
             fallbackDiv.className = 'netdisk-icon-fallback';
             fallbackDiv.textContent = fallbackText;
             fallbackDiv.style.backgroundColor = fallbackBg;
-            container.innerHTML = '';
             container.appendChild(fallbackDiv);
-            if (isXunlei) container.classList.add('xunlei-box');
-        };
-        container.appendChild(img);
+        }
         if (isXunlei) container.classList.add('xunlei-box');
     }
 
@@ -1035,10 +871,6 @@
         let platform = el.dataset.platform;
         if (platform && platform.includes('百度网盘')) platform = '百度网盘（提取码8888）';
         if (!link) return;
-        const card = el.closest('.modal-game-card');
-        let gameId = null;
-        if (card) gameId = parseInt(card.dataset.gameId);
-        if (gameId) incrementClicks(gameId, card);
         showZoom(platform, link);
     }
 
@@ -1059,7 +891,7 @@
         if (pcHint) {
             let tipText = `${platform}APP扫码获取`;
             if (platform.includes('百度网盘')) tipText = `百度网盘APP扫码获取`;
-            if (platform.includes('UC网盘')) tipText = `UC浏览器APP扫码获取`;            
+            if (platform.includes('中国移动网盘')) tipText = `中国移动云盘APP扫码获取`;            
             if (platform.includes('夸克网盘')) tipText = `夸克APP扫码获取`;            
             if (platform.includes('迅雷网盘')) tipText = `迅雷APP扫码获取`;
             pcHint.innerText = tipText;
@@ -1072,7 +904,6 @@
     function closeResultModal() { 
         document.getElementById('resultModal').classList.remove('show');
         document.getElementById('pagination').style.display = 'flex';
-        document.getElementById('searchSortButtons').style.display = 'none';
     }
 
     async function searchByKeyword(keyword) {
@@ -1090,20 +921,6 @@
     function handleNextPage() {
         if (currentMode === 'game' && gameCurrentPage < gameTotalPages) loadGamePage(gameCurrentPage + 1);
         else if (currentMode === 'wish' && wishCurrentPage < wishTotalPages) renderWishModal(wishCurrentPage + 1);
-    }
-
-    function updateSortButtonsUI() {
-        const timeBtn = document.querySelector('#sortButtons .sort-btn[data-sort="time"]');
-        const popBtn = document.querySelector('#sortButtons .sort-btn[data-sort="popularity"]');
-        if (timeBtn) timeBtn.classList.toggle('active', sortType === 'time');
-        if (popBtn) popBtn.classList.toggle('active', sortType === 'popularity');
-    }
-
-    function updateSearchSortButtonsUI() {
-        const timeBtn = document.querySelector('#searchSortButtons .sort-btn[data-sort="time"]');
-        const popBtn = document.querySelector('#searchSortButtons .sort-btn[data-sort="popularity"]');
-        if (timeBtn) timeBtn.classList.toggle('active', currentSearchSort === 'time');
-        if (popBtn) popBtn.classList.toggle('active', currentSearchSort === 'popularity');
     }
 
     function openCollectionModal(type) {
@@ -1160,7 +977,6 @@
             });
         }
         
-        // 强制浏览器在下一帧渲染前计算好高度，防止弹窗动画出现高度突变闪烁
         void colBody.offsetHeight;
         document.getElementById('collectionModal').classList.add('show');
         colBody.scrollTop = 0;
@@ -1336,17 +1152,10 @@
         for (let i=0; i<pageGames.length; i++) {
             const game = pageGames[i];
             const displayDate = getGameChangeDate(game);
-            const clicks = getGameClicks(game.id);
-            const likes = getGameLikes(game.id);
-            const liked = isLiked(game.id);
             html += `<div class="modal-game-card" data-game-id="${game.id}" data-game-name="${escapeHtml(game.name)}">
                         <div class="game-title-row">
                             <div class="game-name">🎮 ${escapeHtml(game.name)}</div>
                             ${displayDate ? `<div class="update-date-badge">更新于 ${displayDate}</div>` : ''}
-                        </div>
-                        <div class="game-stats">
-                            <span class="stat-item">🔥 ${formatNumber(clicks)}</span>
-                            <button class="like-btn stat-item ${liked ? 'liked' : ''}" data-game-id="${game.id}" ${liked ? 'disabled' : ''}>👍 <span class="like-count">${formatNumber(likes)}</span></button>
                         </div>
                         <div class="modal-qr-group">`;
             if (game.links && game.links.length) {
@@ -1356,11 +1165,18 @@
                     if (link.name === '夸克网盘') shortName = '夸克';
                     else if (link.name === '迅雷网盘') shortName = '迅雷';
                     else if (link.name === '百度网盘') shortName = '百度';
-                    else if (link.name === 'UC网盘') shortName = 'UC';
+                    else if (link.name === '中国移动网盘') shortName = '移动';
                     else shortName = '网盘';
+                    
+                    let promoHtml = '';
+                    if (link.name === '中国移动网盘') {
+                        promoHtml = `<div class="special-promo-text"><div>不限速</div><div>无需会员</div></div>`;
+                    }
+                    
                     html += `<div class="modal-qr-item" data-link="${escapeHtml(link.url)}" data-platform="${escapeHtml(link.name)}">
                                 <div class="qr-code-box" id="lib-qr-${i}-${li}"></div>
                                 <div class="qr-label">${shortName}</div>
+                                ${promoHtml}
                              </div>`;
                 }
             } else {
@@ -1380,7 +1196,6 @@
             }
         }
         attachQrZoom();
-        attachLikeEvents();
         document.getElementById('libPageInfo').innerText = `第 ${page}/${totalLibraryPages} 页 (共${totalGames}个)`;
         document.getElementById('libPrevPage').disabled = (page <= 1);
         document.getElementById('libNextPage').disabled = (page >= totalLibraryPages);
@@ -1388,27 +1203,10 @@
         body.scrollTop = 0;
     }
 
-    function attachLikeEvents() {
-        document.querySelectorAll('#libraryBody .like-btn').forEach(btn => {
-            if (btn.classList.contains('liked')) return;
-            btn.removeEventListener('click', likeClickHandler);
-            btn.addEventListener('click', likeClickHandler);
-        });
-    }
-    function likeClickHandler(e) {
-        e.stopPropagation();
-        const btn = e.currentTarget;
-        const gameId = btn.getAttribute('data-game-id');
-        if (gameId && !btn.classList.contains('liked')) incrementLikes(parseInt(gameId), btn);
-    }
-
     function openLibraryModal() {
-        sortType = 'time';
-        updateSortButtonsUI();
         currentLibraryPage = 1;
         renderLibraryPage(1);
         document.getElementById('libraryModal').classList.add('show');
-        fetchStatsFromCloud();
     }
     function closeLibraryModal() { document.getElementById('libraryModal').classList.remove('show'); }
 
@@ -1463,7 +1261,6 @@
             if (!usedCache) showNetworkWarning();
         }
         dataLoaded = true;
-        fetchStatsFromCloud();
     }
 
     function renderHotGames() {
@@ -1530,7 +1327,6 @@
             if (!query) return;
             currentMode = 'game';
             currentGameQuery = query;
-            currentSearchSort = 'time';
             openResultModal();
             loadGamePage(1);
         });
@@ -1574,18 +1370,6 @@
         const searchInput = document.getElementById('gameSearchInput');
         if (searchInput) searchInput.addEventListener('keypress', e => { if (e.key === 'Enter') { e.preventDefault(); document.getElementById('searchBtn').click(); } });
 
-        const timeSortBtn = document.querySelector('#sortButtons .sort-btn[data-sort="time"]');
-        const popSortBtn = document.querySelector('#sortButtons .sort-btn[data-sort="popularity"]');
-        if (timeSortBtn) { timeSortBtn.addEventListener('click', () => { sortType = 'time'; updateSortButtonsUI(); currentLibraryPage = 1; renderLibraryPage(1); }); }
-        if (popSortBtn) { popSortBtn.addEventListener('click', () => { sortType = 'popularity'; updateSortButtonsUI(); currentLibraryPage = 1; renderLibraryPage(1); }); }
-
-        const searchTimeBtn = document.querySelector('#searchSortButtons .sort-btn[data-sort="time"]');
-        const searchPopBtn = document.querySelector('#searchSortButtons .sort-btn[data-sort="popularity"]');
-        if (searchTimeBtn) { searchTimeBtn.addEventListener('click', () => { currentSearchSort = 'time'; loadGamePage(1); }); }
-        if (searchPopBtn) { searchPopBtn.addEventListener('click', () => { currentSearchSort = 'popularity'; loadGamePage(1); }); }
-
-        updateSortButtonsUI();
-
         let hotResizeTimer = null;
         window.addEventListener('resize', () => {
             clearTimeout(hotResizeTimer);
@@ -1595,15 +1379,10 @@
         });
     }
 
-    loadStatsFromLocal();
-    loadLikedGames();
-    loadQueueFromStorage();
     loadStoredUser();
     bindEvents();
-    loadGameData().then(() => {
-        if (dataLoaded) fetchStatsFromCloud();
-    });
-    setInterval(() => { if (dataLoaded) fetchStatsFromCloud(); }, 30000);
+    loadGameData();
+    setInterval(() => { if (dataLoaded) updateTodayUpdateBadge(); }, 60000);
 </script>
 </body>
 </html>
