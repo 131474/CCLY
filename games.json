@@ -1,7 +1,7 @@
 [
   {
-    "name": "GTA6 PC移植版v1.0.2.1+v1.2.6rc1新神larp中文启动器N卡+A卡 帧生成 80-120帧",
-    "shortName": "GTA6|PC移植版|v1.2.6rc1|larp帧生成|150帧左右|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+v1.2.6rc2新神larp中文启动器N卡+A卡 帧生成 150帧",
+    "shortName": "GTA6|PC移植版|v1.2.6rc2|larp帧生成|150帧左右|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -21,7 +21,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSfy5k614os"
       }
     ],
-    "lastChange": "2026-12-08T09:25:28.486Z",
+    "lastChange": "2026-12-08T17:24:10.152Z",
     "id": 3081
   },
   {
@@ -47,8 +47,8 @@
     "id": 3089
   },
   {
-    "name": "塞尔达传说时之笛重制版PC移植版Longshot版v4.0.0正式版官方中文全DLC 4K480帧 8倍帧生成",
-    "shortName": "塞尔达传说|时之笛重制版|Longshot版|v4.0.0|4K480帧",
+    "name": "塞尔达传说时之笛重制版PC移植版Longshot版v4.1.0-nightly-1356正式版官方中文全DLC 4K480帧 8倍帧生成",
+    "shortName": "塞尔达传说|时之笛重制版|Longshot版|v4.1.0|4K480帧",
     "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20260508/2/2/93c28b454d8adb9a9b4afd6bb7a7f0ff.png",
     "links": [
       {
@@ -69,7 +69,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSeA13Z636n"
       }
     ],
-    "lastChange": "2026-12-06T15:35:50.545Z",
+    "lastChange": "2026-12-08T17:04:24.748Z",
     "id": 3072
   },
   {
@@ -166,6 +166,28 @@
     ],
     "lastChange": "2026-12-02T16:22:15.337Z",
     "id": 3005
+  },
+  {
+    "name": "宇宙机器人真PC移植版v1.2.38官方中文全DLC 4K240帧 支持帧生成",
+    "shortName": "宇宙机器人|PC移植版|4K240帧|v1.2.38",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20240607/1717730453_552599.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/740265e560fe"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP6wwqsCS_Wd7WS63YrY6Qy9A1?pwd=3ahc"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1mvaCzq6792aHqfCa8YYXdw?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-08T16:47:25.179Z",
+    "id": 2969
   },
   {
     "name": "星之卡比：探索发现+星耀世界PC移植版v0.8.2官方中文全DLC 5K480帧 8倍帧生成",
@@ -590,28 +612,6 @@
     ],
     "lastChange": "2026-11-22T16:15:25.042Z",
     "id": 3077
-  },
-  {
-    "name": "宇宙机器人真PC移植版v1.2.36官方中文全DLC 4K240帧 支持帧生成",
-    "shortName": "宇宙机器人|PC移植版|4K240帧|v1.2.14",
-    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20240607/1717730453_552599.jpg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/740265e560fe"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP6wwqsCS_Wd7WS63YrY6Qy9A1?pwd=3ahc"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1mvaCzq6792aHqfCa8YYXdw?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-12-07T09:32:24.058Z",
-    "id": 2969
   },
   {
     "name": "转运军团 正式版v1.0.4（2）官方中文全DLC+安卓移植版",
@@ -8564,7 +8564,7 @@
     "id": 364
   },
   {
-    "name": "僵尸世界大战：劫后余生v2.51豪华中文全DLC+佛罗里达章节DLC",
+    "name": "僵尸世界大战：劫后余生v20261207豪华中文全DLC+佛罗里达章节DLC",
     "shortName": "僵尸世界大战",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
@@ -8578,11 +8578,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1tpJaSGJQAGc92e1qpcMDTA?pwd=8888",
+        "url": "https://pan.baidu.com/s/1osVwUSVNX17z9UzE9MW24Q?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-14T17:08:11.037Z",
+    "lastChange": "2026-12-08T14:19:36.635Z",
     "id": 365
   },
   {
