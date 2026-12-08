@@ -1,28 +1,7 @@
 [
   {
-    "name": "【游戏必用】永久免费加速器",
-    "shortName": "永久免费加速器|附兑换码",
-    "cover": "https://cdn.ourplay.net/jiujiuweb/news/e21181abbaeb0f37d43cb8a858b30eac.png",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/b658fe92d528"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP5fSChVPDrTj0umJ0YiPAr6A1?pwd=nw4w"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/16_2Vqcw6c6DQTpmGSkH8mg?pwd=8888"
-      }
-    ],
-    "lastChange": "2026-11-05T11:30:37.595Z",
-    "id": 3018
-  },
-  {
-    "name": "GTA6 PC移植版v1.0.2.1+v1.2.3新神larp中文启动器N卡+A卡 帧生成 80-120帧",
-    "shortName": "GTA6|PC移植版|v1.2.3|larp帧生成|80-120帧|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+v1.2.5rc1新神larp中文启动器N卡+A卡 6倍帧生成 150帧左右",
+    "shortName": "GTA6|PC移植版|v1.2.5rc1|larp帧生成|150帧左右|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -42,7 +21,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSfy5k614os"
       }
     ],
-    "lastChange": "2026-12-07T06:34:43.703Z",
+    "lastChange": "2026-12-08T06:14:36.558Z",
     "id": 3081
   },
   {
@@ -92,6 +71,27 @@
     ],
     "lastChange": "2026-12-06T15:35:50.545Z",
     "id": 3072
+  },
+  {
+    "name": "【游戏必用】永久免费加速器",
+    "shortName": "永久免费加速器|附兑换码",
+    "cover": "https://cdn.ourplay.net/jiujiuweb/news/e21181abbaeb0f37d43cb8a858b30eac.png",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/b658fe92d528"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP5fSChVPDrTj0umJ0YiPAr6A1?pwd=nw4w"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/16_2Vqcw6c6DQTpmGSkH8mg?pwd=8888"
+      }
+    ],
+    "lastChange": "2026-11-05T11:30:37.595Z",
+    "id": 3018
   },
   {
     "name": "进击的巨人3豪华版v1.0.0.0官方中文全DLC+预购奖励",
@@ -5230,6 +5230,10 @@
         "name": "百度网盘",
         "url": "https://pan.baidu.com/s/1HKm7hiOwCWo1nZVJ4isWAA?pwd=8888",
         "code": "8888"
+      },
+      {
+        "name": "中国移动网盘",
+        "url": "https://yun.139.com/shareweb/#/w/i/2zwSfv569ZWhg"
       }
     ],
     "lastChange": "2026-12-06T08:14:15.636Z",
@@ -5296,6 +5300,10 @@
         "name": "百度网盘",
         "url": "https://pan.baidu.com/s/1RtmKBpoGtuEXkbu4Ita0LA?pwd=8888",
         "code": "8888"
+      },
+      {
+        "name": "中国移动网盘",
+        "url": "https://yun.139.com/shareweb/#/w/i/2zwSgn8Vxteo7"
       }
     ],
     "lastChange": "2026-04-07T13:16:39.823Z",
