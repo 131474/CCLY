@@ -25,6 +25,32 @@
     "id": 3081
   },
   {
+    "name": "王国保卫战6：新启程v3.00.014官方中文全DLC+暮光突袭",
+    "shortName": "王国保卫战6|新启程|v2.00.022|皇室大劫案",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259190/9f7d11479e98db4e5798ed936ca69f1ebb5cebe4/header.jpg?t=1794928987",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/ea3bbb894452"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP8VI3xXvzuE7ykWideuQVwuA1?pwd=ep9f"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1730k9W_ONWPZ2i8NICvjdw?pwd=8888",
+        "code": "8888"
+      },
+      {
+        "name": "中国移动网盘",
+        "url": "https://yun.139.com/shareweb/#/w/i/2zwSgZbAfan3w"
+      }
+    ],
+    "lastChange": "2026-12-10T14:37:10.304Z",
+    "id": 2852
+  },
+  {
     "name": "GTA6侠盗猎车手6的PS5版 PPSA38500 v01.002 12.xx系统+9降级补丁+DLC",
     "shortName": "GTA6|侠盗猎车手6|PS5版|折腾机或模拟器",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
@@ -89,6 +115,10 @@
         "name": "百度网盘",
         "url": "https://pan.baidu.com/s/1jXbCwEwC6xuqYmZXELfL_Q?pwd=8888",
         "code": "8888"
+      },
+      {
+        "name": "中国移动网盘",
+        "url": "https://yun.139.com/shareweb/#/w/i/2zwSh5c2tse4e"
       }
     ],
     "lastChange": "2026-12-09T17:09:58.852Z",
@@ -726,28 +756,6 @@
     ],
     "lastChange": "2026-11-18T14:46:31.526Z",
     "id": 3066
-  },
-  {
-    "name": "王国保卫战6：新启程v3.00.014官方中文全DLC+暮光突袭",
-    "shortName": "王国保卫战6|新启程|v2.00.022|皇室大劫案",
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259190/9f7d11479e98db4e5798ed936ca69f1ebb5cebe4/header.jpg?t=1794928987",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/ea3bbb894452"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP8VI3xXvzuE7ykWideuQVwuA1?pwd=ep9f"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1730k9W_ONWPZ2i8NICvjdw?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-12-10T14:37:10.304Z",
-    "id": 2852
   },
   {
     "name": "马里奥赛车8豪华版PC移植版v4.0.1全DLC+联机 4K240帧",
@@ -46825,5 +46833,29 @@
     ],
     "lastChange": "2026-12-06T10:10:04.122Z",
     "id": 3106
+  },
+  {
+    "name": "最终幻想共鸣 数字豪华版v1.0.2.0官方中文全DLC（VBS2.0.3一键启动）",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/24b8231717ad"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP8W2xHY2SAMy2phmpu0wfv7A1?pwd=86nf"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1KrjGJLhlcx_sgvxQ710peg?pwd=8888",
+        "code": "8888"
+      },
+      {
+        "name": "中国移动网盘",
+        "url": "https://yun.139.com/shareweb/#/w/i/2zwSi0g4Wpzll"
+      }
+    ],
+    "lastChange": "2026-12-10T17:59:31.284Z",
+    "id": 3110
   }
 ]
