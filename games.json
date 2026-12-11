@@ -25,6 +25,28 @@
     "id": 3081
   },
   {
+    "name": "空洞骑士：丝之歌v1.1.33339 豪华中文全DLC+悲恸之海DLC+原声音乐集",
+    "shortName": "空洞骑士丝之歌|v1.1.33339|悲恸之海DLC",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/e0b2f4e5f136"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP8aSTo6EMuxliX9yQa3nSnJA1?pwd=7f4c"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1lJJm-m2vLmOc5RM6uM_8rg?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-11T18:59:47.780Z",
+    "id": 70
+  },
+  {
     "name": "王国保卫战6：新启程v3.00.014官方中文全DLC+暮光突袭",
     "shortName": "王国保卫战6|新启程|v3.00.014|皇室大劫案",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259190/9f7d11479e98db4e5798ed936ca69f1ebb5cebe4/header.jpg?t=1794928987",
@@ -125,8 +147,8 @@
     "id": 2961
   },
   {
-    "name": "酒鬼女神的酒诡 豪华版v1.0.0官方中文全DLC+原声原画集",
-    "shortName": "酒鬼女神的酒诡|豪华版|v1.0.0",
+    "name": "酒鬼女神的酒诡 豪华版v1.0.1官方中文全DLC+原声原画集",
+    "shortName": "酒鬼女神的酒诡|豪华版|v1.0.1",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1796777147",
     "links": [
       {
@@ -143,7 +165,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-09T07:33:11.263Z",
+    "lastChange": "2026-12-11T16:26:29.792Z",
     "id": 3109
   },
   {
@@ -4108,7 +4130,7 @@
     "id": 48
   },
   {
-    "name": "最后纪元v1.5.4豪华中文全DLC+单独升级补丁+霜裔之怒升级+离线模式修复+原声音乐集",
+    "name": "最后纪元v1.5.6豪华中文全DLC+单独升级补丁+霜裔之怒升级+离线模式修复+原声音乐集",
     "shortName": "最后纪元",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
@@ -4122,11 +4144,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1n0DbevztJxFZ07yWr0TOpA?pwd=8888",
+        "url": "https://pan.baidu.com/s/1Bh9VTZkNTC18YsYaPzyH0g?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-06T18:18:23.764Z",
+    "lastChange": "2026-12-11T18:23:22.862Z",
     "id": 49
   },
   {
@@ -4455,23 +4477,6 @@
     ],
     "lastChange": "2026-04-07T13:16:39.823Z",
     "id": 69
-  },
-  {
-    "name": "空洞骑士：丝之歌 v1.0.30000 豪华中文版 全DLC",
-    "shortName": "空洞骑士丝之",
-    "cover": "https://via.placeholder.com/80x80?text=Game",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/2d9a561f12df"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VOpRi7tJXfuAnVFvKgGiVyjIA1?pwd=yvpm#"
-      }
-    ],
-    "lastChange": "2026-04-07T13:16:39.823Z",
-    "id": 70
   },
   {
     "name": "星河战队 终焉虫潮 v20260316 中文版",
