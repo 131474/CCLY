@@ -251,6 +251,7 @@
         .modal-qr-item:hover { transform: scale(1.02); background: rgba(200, 225, 255, 0.8); }
         .qr-code-box { width: 100%; aspect-ratio: 1 / 1; background: #f5f5f5; display: flex; align-items: center; justify-content: center; border: 2px solid rgba(60, 140, 210, 0.4); border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); overflow: hidden; }
         .qr-code-box.xunlei-box { border: none !important; box-shadow: none !important; }
+        /* 恢复 cover，填满不留白 */
         .qr-code-box img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
         .netdisk-icon-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; font-weight: bold; color: white; text-transform: uppercase; background-color: #888; border-radius: 12px; }
         .qr-label { font-size: 0.85rem; font-weight: 600; color: #2c5a78; background: rgba(100, 170, 240, 0.08); padding: 0.25rem 0.6rem; border-radius: 30px; text-align: center; line-height: 1.3; white-space: nowrap; letter-spacing: 0.5px; transition: all 0.2s; text-shadow: none; }
@@ -294,10 +295,14 @@
         .special-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
         .switch2-btn { background: linear-gradient(135deg, #ff4e50, #f9d423); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
         .pc-btn { background: linear-gradient(135deg, #00c6ff, #0072ff); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
-        
+        /* 新增两个按钮的样式 */
+        .voice-btn { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); animation: pulse-glow-purple 2s infinite; }
+        .vbs-btn { background: linear-gradient(135deg, #10b981, #047857); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); animation: pulse-glow-green 2s infinite; }
+
         .hot-scroll { display: flex; gap: 1rem; overflow-x: auto; padding-bottom: 0.5rem; scrollbar-width: thin; }
         .hot-item { flex: 0 0 auto; width: 100px; text-align: center; cursor: pointer; transition: transform 0.15s; }
         .hot-item:hover { transform: translateY(-2px); }
+        /* 恢复 cover，填满不留白 */
         .hot-item img { width: 90px; height: 90px; object-fit: cover; border-radius: 16px; background: #f0f0f0; image-rendering: auto; }
         .hot-item.gold img { border: 3px solid #FFA500; box-shadow: 0 0 10px #FFA500, 0 0 20px rgba(255,215,0,0.5); }
         .hot-item.silver img { border: 3px solid #A8A8A8; box-shadow: 0 0 10px #C0C0C0, 0 0 20px rgba(192,192,192,0.5); }
@@ -332,12 +337,17 @@
             .demo-hint { margin: 0 0 0.5rem 0; padding: 0; font-size: 0.75rem; gap: 0.4rem; }
             .mock-link { padding: 0.15rem 0.5rem; font-size: 0.75rem; }
             
-            /* 两个合集按钮居中铺满 */
+            /* 合集按钮改为 2x2 网格 */
             .hot-title-bar { flex-direction: column; align-items: center; margin-bottom: 0.5rem; gap: 0.5rem; }
             .hot-title { font-size: 1rem; }
             .hot-title::after { content: ""; } 
-            .new-buttons-group { width: 100%; justify-content: center; gap: 10px; }
-            .special-btn { flex: 1; padding: 10px 0; font-size: 0.95rem; font-weight: 800; }
+            .new-buttons-group { 
+                display: grid; 
+                grid-template-columns: 1fr 1fr; 
+                width: 100%; 
+                gap: 10px; 
+            }
+            .special-btn { width: 100%; padding: 10px 0; font-size: 0.85rem; font-weight: 800; }
             
             /* 手机端热门区：5列自适应，图片与文字均不溢出，文字每行居中 */
             .hot-scroll {
@@ -479,7 +489,7 @@
                 justify-items: center;
             }
             .hot-item { width: 100%; max-width: 130px; }
-            .hot-item img { width: 115px; height: 115px; max-width: none; margin: 0 auto; border-radius: 18px;}
+            .hot-item img { width: 115px; height: 115px; max-width: none; margin: 0 auto; border-radius: 18px; object-fit: cover; }
             .hot-item span { max-width: 120px; font-size: 0.95rem; margin-top: 0.5rem; }
             .modal-qr-group { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0.4rem; }
             .modal-qr-item { min-width: 70px; max-width: 80px; flex: 0 0 auto; }
@@ -488,10 +498,10 @@
 
             .hot-title-bar { padding: 0 10px; margin-bottom: 1.2rem; }
             .hot-title { font-size: 1.3rem; }
-            .new-buttons-group { flex: 1; display: flex; justify-content: center; gap: 40px; }
+            .new-buttons-group { flex: 1; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
             .special-btn {
-                padding: 16px 40px;
-                font-size: 1.3rem;
+                padding: 16px 30px;
+                font-size: 1.1rem;
                 font-weight: 800;
                 letter-spacing: 1px;
                 border-radius: 50px;
@@ -508,6 +518,16 @@
             0% { box-shadow: 0 0 0 0 rgba(0, 114, 255, 0.7); }
             70% { box-shadow: 0 0 0 15px rgba(0, 114, 255, 0); }
             100% { box-shadow: 0 0 0 0 rgba(0, 114, 255, 0); }
+        }
+        @keyframes pulse-glow-purple {
+            0% { box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(139, 92, 246, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(139, 92, 246, 0); }
+        }
+        @keyframes pulse-glow-green {
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
         }
 
         .mobile-game-qr .qr-code-box { width: 110px; height: 110px; }
@@ -566,15 +586,24 @@
         .simple-modal-btn { background: #2b5f88; color: white; border: none; padding: 8px 24px; border-radius: 4px; font-size: 14px; cursor: pointer; }
 
         /* 优化合集卡片渲染：使用 content-visibility 减少重绘 */
-        .collection-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 1.5rem 1rem; padding: 1rem; justify-items: center; }
+        /* 修改为固定4列，并居中 */
+        .collection-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem 1rem; padding: 1rem; justify-items: center; width: 100%; }
         .collection-card { 
-            display: flex; flex-direction: column; align-items: center; gap: 0.5rem; width: 100%; max-width: 100px; cursor: pointer; transition: transform 0.15s; 
+            display: flex; flex-direction: column; align-items: center; gap: 0.5rem; width: 100%; max-width: 140px; cursor: pointer; transition: transform 0.15s; 
             content-visibility: auto;
             contain-intrinsic-size: 100px 140px;
         }
         .collection-card:hover { transform: translateY(-3px); }
-        .collection-card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 16px; background: #f0f0f0; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border: 1px solid rgba(70, 150, 230, 0.2); }
+        /* 恢复 cover，填满不留白 */
+        .collection-card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 16px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border: 1px solid rgba(70, 150, 230, 0.2); }
         .collection-card span { font-size: 0.85rem; color: #134b66; font-weight: 600; text-align: center; line-height: 1.3; word-break: break-all; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        
+        @media (max-width: 768px) {
+            .collection-grid { gap: 0.8rem 0.2rem; padding: 0.2rem; }
+            .collection-card { gap: 0.2rem; max-width: 100%; }
+            .collection-card img { border-radius: 10px; }
+            .collection-card span { font-size: 0.6rem; line-height: 1.2; }
+        }
     </style>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode/1.5.1/qrcode.min.js"></script>
 </head>
@@ -625,6 +654,8 @@
             <div class="new-buttons-group">
                 <button class="special-btn switch2-btn" id="switch2CollectionBtn">🕹️ Switch2合集</button>
                 <button class="special-btn pc-btn" id="pcCollectionBtn">💻 PC移植版合集</button>
+                <button class="special-btn voice-btn" id="voiceCollectionBtn">🎙️ voice38合集</button>
+                <button class="special-btn vbs-btn" id="vbsCollectionBtn">🖥️ 虚拟机游戏合集</button>
             </div>
         </div>
         <div class="hot-scroll" id="hotScroll"></div>
@@ -982,6 +1013,18 @@
             filtered = gameDB.filter(g => {
                 const nameLower = g.name.toLowerCase().replace(/\s/g, '');
                 return nameLower.includes('pc移植');
+            });
+        } else if (type === 'voice') {
+            title = '🎙️ voice38 游戏合集';
+            filtered = gameDB.filter(g => {
+                const nameLower = g.name.toLowerCase().replace(/\s/g, '');
+                return nameLower.includes('voice');
+            });
+        } else if (type === 'vbs') {
+            title = '🖥️ 虚拟机游戏合集';
+            filtered = gameDB.filter(g => {
+                const nameLower = g.name.toLowerCase().replace(/\s/g, '');
+                return nameLower.includes('vbs');
             });
         }
 
@@ -1384,6 +1427,9 @@
 
         document.getElementById('switch2CollectionBtn').addEventListener('click', () => openCollectionModal('switch2'));
         document.getElementById('pcCollectionBtn').addEventListener('click', () => openCollectionModal('pc'));
+        document.getElementById('voiceCollectionBtn').addEventListener('click', () => openCollectionModal('voice'));
+        document.getElementById('vbsCollectionBtn').addEventListener('click', () => openCollectionModal('vbs'));
+        
         document.getElementById('closeCollectionModalBtn').addEventListener('click', closeCollectionModal);
 
         for (const [btnId, config] of Object.entries(toolButtons)) {
