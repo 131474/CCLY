@@ -1,7 +1,7 @@
 [
   {
-    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.7.3+larp v1.3.1rc4中文启动器N卡+A卡 6倍帧生成 150帧",
-    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.7.3|150帧左右|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.7.6+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
+    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.7.6|150帧左右|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -21,7 +21,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSfy5k614os"
       }
     ],
-    "lastChange": "2026-12-14T17:38:49.801Z",
+    "lastChange": "2026-12-16T09:34:05.600Z",
     "id": 3081
   },
   {
@@ -193,6 +193,10 @@
         "name": "百度网盘",
         "url": "https://pan.baidu.com/s/1sYMQgbQIlD0kyn8AHYWDUg?pwd=8888",
         "code": "8888"
+      },
+      {
+        "name": "中国移动网盘",
+        "url": "https://yun.139.com/shareweb/#/w/i/2zwSkoryXPqzl"
       }
     ],
     "lastChange": "2026-12-11T16:26:29.792Z",
@@ -3934,25 +3938,21 @@
     "id": 32
   },
   {
-    "name": "生灵重塑 数字豪华版v368137官方中文全DLC+囚徒DLC+联机补丁",
+    "name": "生灵重塑 数字豪华版v376329官方中文全DLC+危险信号DLC+联机补丁+原声音乐集",
     "shortName": "生灵重塑中文",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
       {
         "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/b798766db6a2"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP0IaZkd7SM-nsCDvoQjx01xA1?pwd=v8nr"
+        "url": "https://pan.quark.cn/s/5a7db8cdd047"
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/19w0BHYMoOm1Gy8O7r7aiug?pwd=8888",
+        "url": "https://pan.baidu.com/s/1P7oEy9nrdtlRTTBVKsKhYA?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-08-30T17:01:38.719Z",
+    "lastChange": "2026-12-16T09:36:55.949Z",
     "id": 33
   },
   {
@@ -5274,7 +5274,7 @@
     "id": 130
   },
   {
-    "name": "十字军之王3豪华版v1.21.1.1官方中文DLC+丝绸和白银DLC+单独升级补丁+联机补丁+漫画集",
+    "name": "十字军之王3豪华版v1.21.2官方中文DLC+丝绸和白银DLC+单独升级补丁+联机补丁+漫画集",
     "shortName": "十字军之王3",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
@@ -5296,7 +5296,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSfv569ZWhg"
       }
     ],
-    "lastChange": "2026-12-08T17:58:42.529Z",
+    "lastChange": "2026-12-16T10:21:24.555Z",
     "id": 131
   },
   {
@@ -46937,5 +46937,29 @@
     ],
     "lastChange": "2026-12-15T09:35:48.467Z",
     "id": 3112
+  },
+  {
+    "name": "掩蔽v0.1.239官方中文全DLC 免安装解压即玩",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/b0f29a76f4a7"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP8xXxv1FYkxu379Kzh24d8FA1?pwd=mpr5"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1bxBeZuEs1zSgpb4AtEjrpA?pwd=8888",
+        "code": "8888"
+      },
+      {
+        "name": "中国移动网盘",
+        "url": "https://yun.139.com/shareweb/#/w/i/2zwSkNtngjpag"
+      }
+    ],
+    "lastChange": "2026-12-16T09:35:12.279Z",
+    "id": 3113
   }
 ]
