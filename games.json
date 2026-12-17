@@ -25,6 +25,32 @@
     "id": 3081
   },
   {
+    "name": "掩蔽v0.1.248官方中文全DLC 免安装解压即玩",
+    "shortName": "掩蔽|v0.1.248",
+    "cover": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/b0f29a76f4a7"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP8xXxv1FYkxu379Kzh24d8FA1?pwd=mpr5"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1bxBeZuEs1zSgpb4AtEjrpA?pwd=8888",
+        "code": "8888"
+      },
+      {
+        "name": "中国移动网盘",
+        "url": "https://yun.139.com/shareweb/#/w/i/2zwSkNtngjpag"
+      }
+    ],
+    "lastChange": "2026-12-17T17:38:35.414Z",
+    "id": 3113
+  },
+  {
     "name": "幻兽帕鲁正式版 v1.1.0.106683 官方中文全DLC+单独升级补丁+原声音乐集+联机补丁+修改器+完美存档",
     "shortName": "幻兽帕鲁正式版|v1.1.0.106683|并肩同行",
     "cover": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1623730/2ac1780a37316992453ae24154d491614f7466fd/header_alt_assets_4_schinese.jpg?t=1797307552",
@@ -1435,8 +1461,8 @@
     "id": 3011
   },
   {
-    "name": "动物园之星2豪华版v1.0.14.1067620官方中文全DLC（VBS2.0.3一键启动）",
-    "shortName": "动物园之星2|豪华版|v1.0.14.1067620|虚拟机",
+    "name": "动物园之星2豪华版v1.0.15.1072384官方中文全DLC（VBS2.0.3一键启动）",
+    "shortName": "动物园之星2|豪华版|v1.0.15.1072384|虚拟机",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20260529/1780016470_674081.jpg",
     "links": [
       {
@@ -1453,7 +1479,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-12T15:54:54.178Z",
+    "lastChange": "2026-12-17T17:00:39.883Z",
     "id": 2989
   },
   {
@@ -46948,30 +46974,6 @@
     "id": 3112
   },
   {
-    "name": "掩蔽v0.1.246官方中文全DLC 免安装解压即玩",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/b0f29a76f4a7"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP8xXxv1FYkxu379Kzh24d8FA1?pwd=mpr5"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1bxBeZuEs1zSgpb4AtEjrpA?pwd=8888",
-        "code": "8888"
-      },
-      {
-        "name": "中国移动网盘",
-        "url": "https://yun.139.com/shareweb/#/w/i/2zwSkNtngjpag"
-      }
-    ],
-    "lastChange": "2026-12-17T04:23:09.465Z",
-    "id": 3113
-  },
-  {
     "name": "漫威暗夜之子 传奇版v20261216豪华中文全DLC 去除D加密",
     "links": [
       {
@@ -46990,5 +46992,26 @@
     ],
     "lastChange": "2026-12-17T08:17:02.582Z",
     "id": 3114
+  },
+  {
+    "name": "YZR v1.0304629 VBS一键启动",
+    "shortName": "YZR|v1.0304629|VBS一键启动",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/40b2044606b59e0cdd9fb89738895fea8a22067c/header_schinese.jpg?t=1793261976",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/887e4d92519f"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP942cQXtV0v4u0mhvhO7LdmA1?pwd=dyby"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/17DMx2x5xwKdKelJ7XBRJ6Q?pwd=8888"
+      }
+    ],
+    "lastChange": "2026-12-17T18:33:57.796Z",
+    "id": 3115
   }
 ]
