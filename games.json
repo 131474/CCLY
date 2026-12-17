@@ -1,7 +1,7 @@
 [
   {
-    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.7.6+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
-    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.7.6|150帧左右|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.7.7+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
+    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.7.7|150帧左右|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -21,7 +21,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSfy5k614os"
       }
     ],
-    "lastChange": "2026-12-16T09:34:05.600Z",
+    "lastChange": "2026-12-17T04:50:13.375Z",
     "id": 3081
   },
   {
@@ -177,8 +177,8 @@
     "id": 2961
   },
   {
-    "name": "酒鬼女神的酒诡 豪华版v1.0.1官方中文全DLC+原声原画集",
-    "shortName": "酒鬼女神的酒诡|豪华版|v1.0.1",
+    "name": "酒鬼女神的酒诡 豪华版v1.0.2官方中文全DLC+原声原画集",
+    "shortName": "酒鬼女神的酒诡|豪华版|v1.0.2",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1796777147",
     "links": [
       {
@@ -199,7 +199,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSkoryXPqzl"
       }
     ],
-    "lastChange": "2026-12-11T16:26:29.792Z",
+    "lastChange": "2026-12-17T12:14:37.099Z",
     "id": 3109
   },
   {
@@ -2857,7 +2857,7 @@
     "id": 2548
   },
   {
-    "name": "龙之剑：觉醒 豪华版v1.1.2 官方中文全DLC+单独升级补丁+原声原画集+国语配音mod",
+    "name": "龙之剑：觉醒 豪华版v1.2.0官方中文全DLC+单独升级补丁+原声原画集+国语配音",
     "shortName": "龙之剑：觉醒|v1.1.2",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20260417/1776391247_869132.jpg",
     "links": [
@@ -2871,11 +2871,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1z36YRLeDLtpwBxTf-FedOw?pwd=8888",
+        "url": "https://pan.baidu.com/s/1wOEdFHKIz3B9FmFDnF8TCw?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-10-27T08:40:42.011Z",
+    "lastChange": "2026-12-17T14:10:12.149Z",
     "id": 2537
   },
   {
@@ -4535,16 +4535,25 @@
     "id": 74
   },
   {
-    "name": "高能人生2 v20260313 豪华中文版 全DLC",
+    "name": "高能人生2豪华中文v266656全DLC 免安装解压即玩",
     "shortName": "高能人生2",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
       {
         "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/3f069dde7acf"
+        "url": "https://pan.quark.cn/s/e189a13a087d"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP92DC2WKpcNWKIp0KB9GUWDA1?pwd=spxq"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1lXta8tObMItSXaUHeT2-Jg?pwd=8888",
+        "code": "8888"
       }
     ],
-    "lastChange": "2026-04-07T13:16:39.823Z",
+    "lastChange": "2026-12-17T09:03:57.563Z",
     "id": 75
   },
   {
@@ -46939,7 +46948,7 @@
     "id": 3112
   },
   {
-    "name": "掩蔽v0.1.241官方中文全DLC 免安装解压即玩",
+    "name": "掩蔽v0.1.246官方中文全DLC 免安装解压即玩",
     "links": [
       {
         "name": "夸克网盘",
@@ -46959,7 +46968,27 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSkNtngjpag"
       }
     ],
-    "lastChange": "2026-12-16T12:20:47.073Z",
+    "lastChange": "2026-12-17T04:23:09.465Z",
     "id": 3113
+  },
+  {
+    "name": "漫威暗夜之子 传奇版v20261216豪华中文全DLC 去除D加密",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/242e0a083ffc"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP91tgnLJ_YKvxnf-9sa34zQA1?pwd=tktx"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1SeWNUw-KohN3LOAdsc-ZBA?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-17T08:17:02.582Z",
+    "id": 3114
   }
 ]
