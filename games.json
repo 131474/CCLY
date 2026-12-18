@@ -25,8 +25,51 @@
     "id": 3081
   },
   {
-    "name": "掩蔽v0.1.248官方中文全DLC 免安装解压即玩",
-    "shortName": "掩蔽|v0.1.248",
+    "name": "仁王3豪华版仁王3中文全DLC+天草大乱DLC+联机补丁+单独升级补丁",
+    "shortName": "仁王3|v3.00.02|天草大乱DLC",
+    "cover": "https://imgs.ali213.net/oday/uploadfile/2026/01/29/20260129122017834.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/b788cd5e1969"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP97DHY2hqGqpcv6IelCi5S2A1?pwd=ymun"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1B1cLxWgFaxLAFuhjKOkoPw?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-18T08:20:36.254Z",
+    "id": 32
+  },
+  {
+    "name": "咚奇刚：蕉力全开PC移植版v3.2.0-0.7.1官方中文全DLC 4K240帧 8倍帧生成",
+    "shortName": "咚奇刚蕉力全开|PC移植版|4K240帧|8倍帧生成|v3.2.0-0.7.1",
+    "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20250403/2/2/7302cfaa29de0d1d8ae43db4f63a3c83.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/e6b245729770"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP97WOt97tEVjegmSyE7B-HOA1?pwd=3sa2"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1lw9xPGrDwJtcXx0PZz_8Wg?pwd=8888"
+      }
+    ],
+    "lastChange": "2026-12-18T09:41:19.464Z",
+    "id": 3031
+  },
+  {
+    "name": "掩蔽v0.1.249官方中文全DLC 免安装解压即玩",
+    "shortName": "掩蔽|v0.1.249",
     "cover": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
     "links": [
       {
@@ -47,7 +90,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSkNtngjpag"
       }
     ],
-    "lastChange": "2026-12-17T17:38:35.414Z",
+    "lastChange": "2026-12-18T05:32:48.339Z",
     "id": 3113
   },
   {
@@ -411,27 +454,6 @@
     "id": 3108
   },
   {
-    "name": "咚奇刚：蕉力全开PC移植版v3.2.0-0.5.7官方中文全DLC 4K240帧 8倍帧生成",
-    "shortName": "咚奇刚蕉力全开|PC移植版|4K240帧|8倍帧生成|v3.2.0-0.5.7",
-    "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20250403/2/2/7302cfaa29de0d1d8ae43db4f63a3c83.jpg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/cefadd931e2e"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP8FroqznBGb_PESzXWZ_DT7A1?pwd=bxzv"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1thb3tM1sy6Ep8OJ_OPmr1Q?pwd=8888"
-      }
-    ],
-    "lastChange": "2026-12-05T06:28:35.451Z",
-    "id": 3031
-  },
-  {
     "name": "星之卡比新星同盟PC移植版v4.0.0-1.0.4官方中文全DLC 4K240帧 帧生成",
     "shortName": "星之卡比|新星同盟|PC移植版|v1.0.0",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180528/1527500418_571428.jpg",
@@ -766,7 +788,7 @@
     "id": 3077
   },
   {
-    "name": "转运军团 正式版v1.0.4（2）官方中文全DLC+安卓移植版",
+    "name": "转运军团 正式版v1.0.5 官方中文全DLC+安卓移植版",
     "shortName": "转运军团|正式版|v1.0.4（2）|新增安卓移植版",
     "cover": "https://imgs.ali213.net/Spe/2026/11/17/202611175505573.jpg",
     "links": [
@@ -780,15 +802,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1mULqU-5Yh023yfLP8_GZUQ?pwd=8888",
+        "url": "https://pan.baidu.com/s/1V69PB-HJs1mt8XEdApcVUQ?pwd=8888",
         "code": "8888"
-      },
-      {
-        "name": "中国移动网盘",
-        "url": "https://yun.139.com/shareweb/#/w/i/2yA8YPCPA42ju"
       }
     ],
-    "lastChange": "2026-11-30T08:21:10.359Z",
+    "lastChange": "2026-12-18T06:48:04.026Z",
     "id": 3068
   },
   {
@@ -3940,28 +3958,6 @@
     ],
     "lastChange": "2026-11-18T10:30:20.816Z",
     "id": 30
-  },
-  {
-    "name": "仁王3豪华版v2.02.00中文全DLC+联机补丁+单独升级补丁",
-    "shortName": "仁王3",
-    "cover": "https://via.placeholder.com/80x80?text=Game",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/9c56a2e5fc44"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP-OObEEAY9X53miIEn9qi80A1?pwd=pf2b"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1flMjPCj55AM7747O_ys1Dg?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-09-21T10:52:11.477Z",
-    "id": 32
   },
   {
     "name": "生灵重塑 数字豪华版v376329官方中文全DLC+危险信号DLC+联机补丁+原声音乐集",
@@ -14521,7 +14517,7 @@
     "id": 797
   },
   {
-    "name": "土豆兄弟v1.2.0.1豪华中文全DLC+史前惧兽DLC",
+    "name": "土豆兄弟v1.2.0.7豪华中文全DLC+史前惧兽DLC+原声音乐集",
     "shortName": "土豆兄弟官方",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
@@ -14535,11 +14531,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1lIYW9OhXDSe8xprW-sl4RA?pwd=8888",
+        "url": "https://pan.baidu.com/s/1mqIji2tz-1QxvrDcrNgyUg?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-04T04:21:06.617Z",
+    "lastChange": "2026-12-18T09:33:37.128Z",
     "id": 800
   },
   {
