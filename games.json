@@ -1,7 +1,7 @@
 [
   {
-    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.7.7+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
-    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.7.7|150帧左右|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.8.1+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
+    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.8.1|150帧左右|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -10,7 +10,7 @@
       },
       {
         "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP80wf67MJ1y0jf_SA0_aWYjA1?pwd=8vmq"
+        "url": "https://pan.xunlei.com/s/VP9C5BJVqr8PSu6vrP2ywLxyA1?pwd=vnuw"
       },
       {
         "name": "百度网盘",
@@ -21,7 +21,7 @@
         "url": "https://yun.139.com/shareweb/#/w/i/2zwSfy5k614os"
       }
     ],
-    "lastChange": "2026-12-17T04:50:13.375Z",
+    "lastChange": "2026-12-19T07:01:49.844Z",
     "id": 3081
   },
   {
@@ -45,6 +45,28 @@
     ],
     "lastChange": "2026-12-19T05:50:35.739Z",
     "id": 3116
+  },
+  {
+    "name": "真女神转生5：复仇 豪华版v1.03a官方中文全DLC voices38解压即玩",
+    "shortName": "真女神转生5|复仇 豪华版|voices38",
+    "cover": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1875830/header_schinese.jpg?t=1763530264",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/ba666cec69ae"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP9CEYcD4Xzsa8flfEaGtm8-A1?pwd=nnze"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/194Qo_2q9QjrOTBe3q5863w?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-19T07:44:15.151Z",
+    "id": 3117
   },
   {
     "name": "仁王3豪华版仁王3中文全DLC+天草大乱DLC+联机补丁+单独升级补丁",
