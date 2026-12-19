@@ -2105,7 +2105,7 @@
     "id": 2844
   },
   {
-    "name": "守墓人2豪华版v1.013.4官方中文全DLC",
+    "name": "守墓人2豪华版v1.014.3官方中文全DLC",
     "shortName": "守墓人2|v1.013.4",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/8bfd6d4cd1ae84a26860992c4aac8c05458b123c/header_alt_assets_1_schinese.jpg?t=1790131843",
     "links": [
@@ -2119,15 +2119,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1n_NYYOdgxbqBGxfnrAKMHw?pwd=8888",
+        "url": "https://pan.baidu.com/s/1egWUO-J_4RJQen4oitemag?pwd=8888",
         "code": "8888"
-      },
-      {
-        "name": "中国移动网盘",
-        "url": "https://yun.139.com/shareweb/#/w/i/2zwJD3BaSaYhj"
       }
     ],
-    "lastChange": "2026-12-03T17:20:52.391Z",
+    "lastChange": "2026-12-19T11:31:27.150Z",
     "id": 2839
   },
   {
@@ -8995,7 +8991,7 @@
     "id": 384
   },
   {
-    "name": "群星 银河版v4.6.0豪华中文全DLC+原声原画集+超清壁纸",
+    "name": "群星 银河版v4.6.2豪华中文全DLC+原声原画集+超清壁纸",
     "shortName": "群星",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
@@ -9009,11 +9005,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1l3K4LDmKfwnkQRZDKj07rQ?pwd=8888",
+        "url": "https://pan.baidu.com/s/1L7axsZdgg_852OuEtaqN0Q?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-11-27T15:44:18.801Z",
+    "lastChange": "2026-12-19T15:12:35.405Z",
     "id": 386
   },
   {
@@ -13274,25 +13270,25 @@
     "id": 702
   },
   {
-    "name": "战锤40K：行商浪人 豪华版v1.7.0.2260 官方中文全DLC+受诅者圣行DLC",
+    "name": "战锤40K：行商浪人 豪华版v1.7.2.2442 官方中文全DLC+亡者行军DLC",
     "shortName": "战锤40K行",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
       {
         "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/2f6b09bc3aa5"
+        "url": "https://pan.quark.cn/s/68aebbf99f6a"
       },
       {
         "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP-oZu4Sa64fzQELLjyEKEkVA1?pwd=7zpt"
+        "url": "https://pan.xunlei.com/s/VP9D5rgMfFVhzah3X0sDgI8VA1?pwd=i4nq"
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1Mw_SIj2A7W9cWjTKjrCxfw?pwd=8888",
+        "url": "https://pan.baidu.com/s/1wfevaqnEojupRI_XapuCQg?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-09T11:16:31.987Z",
+    "lastChange": "2026-12-19T11:55:48.719Z",
     "id": 703
   },
   {
@@ -47062,5 +47058,25 @@
     ],
     "lastChange": "2026-12-17T18:33:57.796Z",
     "id": 3115
+  },
+  {
+    "name": "恶意不息 周年纪念版v36823官方中文全DLC+原声音乐集",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/713fd6f3e26c"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP9EVY4XPM52GiJP5bezW1sIA1?pwd=w5pk"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1RNiG8RNVwofjGF1lduqU5A?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-19T18:17:11.451Z",
+    "id": 3118
   }
 ]
