@@ -1,7 +1,7 @@
 [
   {
-    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.9.0-rc.3+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
-    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.9.0-rc.2|150帧左右|N卡+A卡",
+    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.9.0正式版+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
+    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.9.0正式版|150帧左右|N卡+A卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -17,7 +17,7 @@
         "url": "https://pan.baidu.com/s/1MYN-OBPk0yGJ-ISSeHOuWg?pwd=8888"
       }
     ],
-    "lastChange": "2026-12-21T09:03:45.628Z",
+    "lastChange": "2026-12-22T09:49:57.438Z",
     "id": 3081
   },
   {
@@ -67,7 +67,7 @@
   {
     "name": "塞尔达传说王国之泪NS2版PC移植版v1.4.3-0.4.0官方中文全DLC 4K240帧",
     "shortName": "塞尔达传说|王国之泪|NS2版|PC移植版|v1.4.3-0.4.0",
-    "cover": "https://img.mediaflare.icu/wordpress/wp-content/uploads/2025/09/1125074_front.jpg",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20220914/1663123134_230101.jpg",
     "links": [
       {
         "name": "夸克网盘",
@@ -89,7 +89,7 @@
   {
     "name": "（Switch2）塞尔达传说王国之泪NS2版v1.4.3+1DLC",
     "shortName": "Switch2|塞尔达传说|王国之泪|v1.4.3+1DLC",
-    "cover": "https://img.mediaflare.icu/wordpress/wp-content/uploads/2025/09/1125074_front.jpg",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20220914/1663123134_230101.jpg",
     "links": [
       {
         "name": "夸克网盘",
@@ -218,8 +218,8 @@
     "id": 3113
   },
   {
-    "name": "幻兽帕鲁正式版 v1.1.0.106683 官方中文全DLC+单独升级补丁+原声音乐集+联机补丁+修改器+完美存档",
-    "shortName": "幻兽帕鲁正式版|v1.1.0.106683|并肩同行",
+    "name": "幻兽帕鲁正式版 v1.1.1.106792官方中文全DLC+单独升级补丁+原声音乐集+联机补丁+修改器+完美存档",
+    "shortName": "幻兽帕鲁正式版|v1.1.1.106792|并肩同行",
     "cover": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1623730/2ac1780a37316992453ae24154d491614f7466fd/header_alt_assets_4_schinese.jpg?t=1797307552",
     "links": [
       {
@@ -234,13 +234,9 @@
         "name": "百度网盘",
         "url": "https://pan.baidu.com/s/1aNK91TfPbli7h_sRoFdmWw?pwd=8888",
         "code": "8888"
-      },
-      {
-        "name": "中国移动网盘",
-        "url": "https://yun.139.com/shareweb/#/w/i/2zwSjZpMqUE3q"
       }
     ],
-    "lastChange": "2026-12-15T12:55:36.388Z",
+    "lastChange": "2026-12-22T08:33:33.567Z",
     "id": 236
   },
   {
