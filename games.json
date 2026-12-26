@@ -1,7 +1,7 @@
 [
   {
-    "name": "GTA6 PC移植版v1.0.2.1+vodka v0.9.2+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
-    "shortName": "GTA6|PC移植版|最强启动器|vodka|v0.9.2|150帧左右|N卡+A卡+i卡",
+    "name": "GTA6 PC移植版v1.0.2.1+vodka v1.1.2+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
+    "shortName": "GTA6|PC移植版|最强启动器|vodka|v1.1.2|150帧左右|N卡+A卡+i卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -17,8 +17,52 @@
         "url": "https://pan.baidu.com/s/1MYN-OBPk0yGJ-ISSeHOuWg?pwd=8888"
       }
     ],
-    "lastChange": "2026-12-24T08:38:29.844Z",
+    "lastChange": "2026-12-26T12:25:39.140Z",
     "id": 3081
+  },
+  {
+    "name": "红色沙漠增强版v2.07.01豪华中文全DLC+未知征途DLC voices38解压即玩",
+    "shortName": "红色沙漠|v2.07.01|voices38",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20260319/1773889078_911049.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/35f4b263bf9a"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP9mHpfzFD2ltb4lV9u_a_cmA1?pwd=zdky"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1GWWkBuyfe3yyRiq6sb073A?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-26T12:23:14.957Z",
+    "id": 31
+  },
+  {
+    "name": "恶魔之魂 重制版PC移植版v1.007-0.2.9官方中文全DLC 4K240帧",
+    "shortName": "恶魔之魂重制版|PC移植版|4K240帧",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20200612/1591929028_470185.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/1de8487532d8"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP4wyeLPm0hnqfcc98ISskFyA1?pwd=m7xh"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1TrMLEizd3osYXiXBohnfvw?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-26T12:08:13.951Z",
+    "id": 2979
   },
   {
     "name": "轨道双子星 数字豪华版PC移植版v0.2.1官方中文全DLC+国语配音",
@@ -329,8 +373,8 @@
     "id": 3117
   },
   {
-    "name": "仁王3豪华版仁王3中文全DLC+天草大乱DLC+联机补丁+单独升级补丁",
-    "shortName": "仁王3|v3.00.02|天草大乱DLC",
+    "name": "仁王3豪华版v3.01.01官方中文全DLC+天草大乱DLC+联机补丁+单独升级补丁",
+    "shortName": "仁王3|v3.01.01|天草大乱DLC",
     "cover": "https://imgs.ali213.net/oday/uploadfile/2026/01/29/20260129122017834.jpg",
     "links": [
       {
@@ -347,7 +391,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-18T08:20:36.254Z",
+    "lastChange": "2026-12-26T05:44:55.994Z",
     "id": 32
   },
   {
@@ -2208,8 +2252,8 @@
     "id": 2844
   },
   {
-    "name": "守墓人2豪华版v1.014.4官方中文全DLC",
-    "shortName": "守墓人2|v1.014.4",
+    "name": "守墓人2豪华版v1.014.5官方中文全DLC",
+    "shortName": "守墓人2|v1.014.5",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/8bfd6d4cd1ae84a26860992c4aac8c05458b123c/header_alt_assets_1_schinese.jpg?t=1790131843",
     "links": [
       {
@@ -2226,7 +2270,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-23T14:08:14.985Z",
+    "lastChange": "2026-12-26T04:25:58.962Z",
     "id": 2839
   },
   {
@@ -2890,28 +2934,6 @@
     "id": 1951
   },
   {
-    "name": "红色沙漠 v1.14.00非虚拟机voice38版 豪华中文全DLC+单独补丁 解压即玩",
-    "shortName": "红色沙漠|非虚拟机|去除D加密",
-    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20260319/1773889078_911049.jpg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/3d8068c21a4f"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VOz9kChjSHm2yYHOdMpnRUMMA1?pwd=u4qz"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1Id-SZ2kJ6bg8CNfHqd0pSw?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-08-04T03:12:32.367Z",
-    "id": 31
-  },
-  {
     "name": "阿凡达潘多拉边境v2.7 非虚拟机voice38版 豪华中文全DLC 解压即玩",
     "shortName": "阿凡达潘多拉边境|非虚拟机|解压即玩",
     "cover": "https://x0.ifengimg.com/ucms/2023_38/0605E08C9F2169CA99E92573852B170DCB54FCC2_size44_w539_h303.jpg",
@@ -3461,7 +3483,7 @@
     "id": 1637
   },
   {
-    "name": "歧路旅人0豪华版v1.0.9.0官方中文全DLC",
+    "name": "歧路旅人0豪华版v1.0.10.0官方中文全DLC",
     "shortName": "歧路旅人0|非虚拟机|v1.0.9.0",
     "cover": "https://img.3dmgame.com/uploads/images/news/20250905/1757032047_874149.jpg",
     "links": [
@@ -3475,11 +3497,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1MoWE6RpWGs1xqo2-3qtg5Q?pwd=8888",
+        "url": "https://pan.baidu.com/s/18bqvidoNpCeZcKnLSs_svg?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-05T04:30:36.869Z",
+    "lastChange": "2026-12-25T17:07:20.012Z",
     "id": 1639
   },
   {
@@ -14286,7 +14308,7 @@
     "id": 767
   },
   {
-    "name": "吸血鬼幸存者 v1.17.108 官方中文DLC+血月遗产DLC+原声音乐集",
+    "name": "吸血鬼幸存者 1.17.129 官方中文DLC+血月遗产DLC+原声音乐集",
     "shortName": "吸血鬼幸存者",
     "cover": "https://via.placeholder.com/80x80?text=Game",
     "links": [
@@ -14300,11 +14322,11 @@
       },
       {
         "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1gyx1R8U-hsfQuxvHwsWa9Q?pwd=8888",
+        "url": "https://pan.baidu.com/s/1u_v7zyeoCJdj0UG_3YqjKA?pwd=8888",
         "code": "8888"
       }
     ],
-    "lastChange": "2026-10-17T05:43:04.447Z",
+    "lastChange": "2026-12-26T05:56:09.887Z",
     "id": 768
   },
   {
@@ -45549,28 +45571,6 @@
     ],
     "lastChange": "2026-10-27T10:35:44.691Z",
     "id": 2978
-  },
-  {
-    "name": "恶魔之魂 重制版PC移植版v1.007.000官方中文全DLC 4K240帧",
-    "shortName": "恶魔之魂重制版|PC移植版|4K240帧",
-    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20200612/1591929028_470185.jpg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/1de8487532d8"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP4wyeLPm0hnqfcc98ISskFyA1?pwd=m7xh"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1qAA8yzqv3VHWX6boxKThLQ?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-10-27T11:44:23.255Z",
-    "id": 2979
   },
   {
     "name": "旺达与巨像 重制版PC移植版v1.01官方中文全DLC 4K240帧",
