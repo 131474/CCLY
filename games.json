@@ -21,6 +21,28 @@
     "id": 3081
   },
   {
+    "name": "塞尔达传说王国之泪NS2版PC移植版v1.4.3-0.6.1官方中文全DLC 4K240帧",
+    "shortName": "塞尔达传说|王国之泪|NS2版|PC移植版|v1.4.3-0.6.1",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20220914/1663123134_230101.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/cbb1f8907074"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP9J2Jl6XcDi1fxK2Sg9CmH5A1?pwd=mrtn"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1h6tiq_Oy4rZpeq98YvUsjQ?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-27T08:56:57.947Z",
+    "id": 3120
+  },
+  {
     "name": "红色沙漠增强版v2.07.01豪华中文全DLC+未知征途DLC voices38解压即玩",
     "shortName": "红色沙漠|v2.07.01|voices38",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20260319/1773889078_911049.jpg",
@@ -110,7 +132,7 @@
   },
   {
     "name": "星之卡比：探索发现+星耀世界PC移植版v0.9.1官方中文全DLC 5K480帧 8倍帧生成",
-    "shortName": "星之卡比|探索发现|星耀世界v0.8.2|PC移植版|5K480帧",
+    "shortName": "星之卡比|探索发现|星耀世界v0.9.1|PC移植版|5K480帧",
     "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20250403/7/7/a387dac037ad16cd55b0225ce64e8a63.jpg",
     "links": [
       {
@@ -285,28 +307,6 @@
     "id": 3045
   },
   {
-    "name": "塞尔达传说王国之泪NS2版PC移植版v1.4.3-0.4.0官方中文全DLC 4K240帧",
-    "shortName": "塞尔达传说|王国之泪|NS2版|PC移植版|v1.4.3-0.4.0",
-    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20220914/1663123134_230101.jpg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/cbb1f8907074"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP9J2Jl6XcDi1fxK2Sg9CmH5A1?pwd=mrtn"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1h6tiq_Oy4rZpeq98YvUsjQ?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-12-20T15:24:37.724Z",
-    "id": 3120
-  },
-  {
     "name": "（Switch2）塞尔达传说王国之泪NS2版v1.4.3+1DLC",
     "shortName": "Switch2|塞尔达传说|王国之泪|v1.4.3+1DLC",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20220914/1663123134_230101.jpg",
@@ -416,8 +416,8 @@
     "id": 3031
   },
   {
-    "name": "掩蔽v0.1.261官方中文全DLC+修改器",
-    "shortName": "掩蔽|v0.1.261",
+    "name": "掩蔽v0.1.277官方中文全DLC+修改器",
+    "shortName": "掩蔽|v0.1.277",
     "cover": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
     "links": [
       {
@@ -434,7 +434,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-21T15:15:20.895Z",
+    "lastChange": "2026-12-27T08:45:21.981Z",
     "id": 3113
   },
   {
@@ -47159,5 +47159,25 @@
     ],
     "lastChange": "2026-12-25T15:21:13.317Z",
     "id": 3118
+  },
+  {
+    "name": "绝地潜兵2超级公民版v01.007.101联机版 官方中文全DLC",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/456a8f7b3511"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP9qrDSg0Yn8TmdR1lTiUVbZA1?pwd=iaaw"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1HS8THmoUIrVa2eAb_4D8VQ?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-27T09:45:43.469Z",
+    "id": 3125
   }
 ]
