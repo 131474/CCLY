@@ -1,7 +1,7 @@
 [
   {
-    "name": "GTA6 PC移植版v1.0.2.1+vodka v1.1.2+larp v1.4.1rc1中文启动器N卡+A卡 6倍帧生成 150帧",
-    "shortName": "GTA6|PC移植版|最强启动器|vodka|v1.1.2|150帧左右|N卡+A卡+i卡",
+    "name": "GTA6 PC移植版v1.0.2.1+vodka v1.1.4+Tequila v0.8.1中文启动器N卡+A卡 6倍帧生成 150帧",
+    "shortName": "GTA6|PC移植版|最强启动器|vodka|v1.1.4|150帧左右|N卡+A卡+i卡",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20231206/1701829632_433322.jpg",
     "links": [
       {
@@ -17,7 +17,7 @@
         "url": "https://pan.baidu.com/s/1MYN-OBPk0yGJ-ISSeHOuWg?pwd=8888"
       }
     ],
-    "lastChange": "2026-12-26T12:25:39.140Z",
+    "lastChange": "2026-12-28T14:09:15.154Z",
     "id": 3081
   },
   {
@@ -43,8 +43,8 @@
     "id": 3127
   },
   {
-    "name": "塞尔达传说王国之泪NS2版PC移植版v1.4.3-0.6.1官方中文全DLC 4K240帧",
-    "shortName": "塞尔达传说|王国之泪|NS2版|PC移植版|v1.4.3-0.6.1",
+    "name": "塞尔达传说王国之泪NS2版PC移植版v1.4.3-0.6.2官方中文全DLC 4K240帧",
+    "shortName": "塞尔达传说|王国之泪|NS2版|PC移植版|v1.4.3-0.6.2",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20220914/1663123134_230101.jpg",
     "links": [
       {
@@ -61,7 +61,7 @@
         "code": "8888"
       }
     ],
-    "lastChange": "2026-12-27T08:56:57.947Z",
+    "lastChange": "2026-12-28T14:11:27.076Z",
     "id": 3120
   },
   {
@@ -85,6 +85,28 @@
     ],
     "lastChange": "2026-12-26T12:23:14.957Z",
     "id": 31
+  },
+  {
+    "name": "塞尔达传说 王国之泪PC移植版v1.4.3-0.6.0官方中文4K240帧 最稳定版",
+    "shortName": "塞尔达传说|王国之泪|PC移植版|4K240帧",
+    "cover": "https://img.3dmgame.com/uploads/images/news/20220914/1663104992_905883.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/50a667de2d7b"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VP9x7X20HwdOyhXtUHt6rddMA1?pwd=vi8y"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1l9lOoj2p1O8ycSmezZDbuA?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-28T14:58:11.364Z",
+    "id": 3005
   },
   {
     "name": "恶魔之魂 重制版PC移植版v1.007-0.2.9官方中文全DLC 4K240帧",
@@ -633,28 +655,6 @@
     ],
     "lastChange": "2026-11-05T11:30:37.595Z",
     "id": 3018
-  },
-  {
-    "name": "塞尔达传说 王国之泪PC移植版v1.4.3-0.5.3官方中文4K240帧 最稳定版",
-    "shortName": "塞尔达传说|王国之泪|PC移植版|4K240帧",
-    "cover": "https://img.3dmgame.com/uploads/images/news/20220914/1663104992_905883.jpg",
-    "links": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/a88998d21a85"
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/s/VP8u_3c-iqgY6jGU_IoTq8qJA1?pwd=qpjv"
-      },
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1chVrdVyxch1hut9O2K_XwQ?pwd=8888",
-        "code": "8888"
-      }
-    ],
-    "lastChange": "2026-12-15T16:44:07.541Z",
-    "id": 3005
   },
   {
     "name": "宇宙机器人真PC移植版v1.2.38官方中文全DLC 4K240帧 支持帧生成",
