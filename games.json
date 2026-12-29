@@ -21,6 +21,49 @@
     "id": 3081
   },
   {
+    "name": "塞尔达传说旷野之息NS2版PC移植版v1.9.0-0.2.2官方中文全DLC 4K240帧",
+    "shortName": "塞尔达传说|旷野之息|NS2版|PC移植版|v1.9.0-0.2.2",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180723/1532325862_201691.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/c7ec61f7ba54"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VPA1YQrf8sJ9lts_FVBE7lb0A1?pwd=xan5"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/12BLX_ommUM-mjomSRL_zWA?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-29T16:08:38.659Z",
+    "id": 3129
+  },
+  {
+    "name": "（Switch2）塞尔达传说旷野之息官方中文v1.9.0+2DLC",
+    "shortName": "Switch2|塞尔达传说|旷野之息|v1.9.0+2DLC",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180723/1532325862_201691.jpg",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/cd2ebca5c79e"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VPA1byH9e0fRlmy8Xf1hykYyA1?pwd=dqgq"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1egmX0g6H86M_d8H8VoGEKw?pwd=8888"
+      }
+    ],
+    "lastChange": "2026-12-29T16:27:10.301Z",
+    "id": 3130
+  },
+  {
     "name": "男性止步！美女公寓的秘密v20261225官方中文全DLC+5套珍藏包",
     "shortName": "男性止步！|美女公寓的秘密|v20261225|含5套珍藏包",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20261027/1793069623_599678.jpg",
@@ -47223,5 +47266,25 @@
     ],
     "lastChange": "2026-12-27T09:45:43.469Z",
     "id": 3125
+  },
+  {
+    "name": "看门狗2黄金版v1.017.189.2.1088394豪华中文全DLC SAKURAA版解压即玩",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/900682305b64"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VPA171LmJU6QKSGTTTtoL9HtA1?pwd=mubf"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1SlcCv_qjPeoyFyrWxIiP6w?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2026-12-29T14:58:39.149Z",
+    "id": 3128
   }
 ]
