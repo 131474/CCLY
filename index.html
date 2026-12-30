@@ -205,6 +205,7 @@
         #resultModal { z-index: 1002; }
         #collectionModal { z-index: 1001; }
         #libraryModal { z-index: 1000; }
+        #recruitModal { z-index: 1010; }
         
         .modal-container { 
             background: rgba(248, 250, 252, 0.98); 
@@ -296,6 +297,26 @@
         .voice-btn { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); animation: pulse-glow-purple 2s infinite; }
         .vbs-btn { background: linear-gradient(135deg, #10b981, #047857); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); animation: pulse-glow-green 2s infinite; }
 
+        /* ===== 本轮新增：招兼职代发按钮 ===== */
+        .recruit-btn {
+            background: linear-gradient(135deg, #ee0979 0%, #ff6a00 100%);
+            color: #fff;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.35);
+            flex-direction: column;
+            gap: 0;
+            line-height: 1.12;
+            border: 2px solid #ffe066;
+            animation: pulse-glow-recruit 1.6s infinite;
+            letter-spacing: 0.5px;
+            font-weight: 900;
+        }
+        .recruit-btn span { display: block; white-space: nowrap; }
+        @keyframes pulse-glow-recruit {
+            0% { box-shadow: 0 0 0 0 rgba(238, 9, 121, 0.85), 0 4px 12px rgba(0,0,0,0.2); }
+            70% { box-shadow: 0 0 0 15px rgba(238, 9, 121, 0), 0 4px 12px rgba(0,0,0,0.2); }
+            100% { box-shadow: 0 0 0 0 rgba(238, 9, 121, 0), 0 4px 12px rgba(0,0,0,0.2); }
+        }
+
         .hot-scroll { display: flex; gap: 1rem; overflow-x: auto; padding-bottom: 0.5rem; scrollbar-width: thin; }
         .hot-item { flex: 0 0 auto; width: 100px; text-align: center; cursor: pointer; transition: transform 0.15s; }
         .hot-item:hover { transform: translateY(-2px); }
@@ -309,7 +330,7 @@
         
         .zoom-red-notice { color: #ff0000; font-weight: bold; font-size: 0.85rem; margin-top: 12px; padding: 4px 16px; background: rgba(255,255,255,0.85); border-radius: 20px; text-align: center; line-height: 1.4; }
         
-        /* ===== 骨架屏（第三处改动：首屏 loading 态） ===== */
+        /* ===== 骨架屏 ===== */
         .hot-skeleton {
             width: 90px;
             height: 90px;
@@ -325,6 +346,99 @@
             0% { background-position: 200% 0; }
             100% { background-position: -200% 0; }
         }
+        
+        /* ===== 本轮新增：招兼职代发模态框 ===== */
+        .recruit-modal-container {
+            max-width: 520px;
+            padding: 0;
+            overflow: hidden;
+            background: transparent;
+            border: 2px solid rgba(255, 200, 100, 0.6);
+            border-radius: 2rem;
+            box-shadow: 0 30px 60px rgba(0, 20, 50, 0.5);
+        }
+        .recruit-modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+            background: linear-gradient(135deg, #ee0979 0%, #ff6a00 100%);
+            color: #fff;
+            border-radius: 2rem 2rem 0 0;
+        }
+        .recruit-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #fff;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            letter-spacing: 1px;
+        }
+        .recruit-modal-container .modal-close {
+            background: rgba(255,255,255,0.25);
+            border: 1px solid rgba(255,255,255,0.5);
+            color: #fff;
+        }
+        .recruit-modal-container .modal-close:hover {
+            background: rgba(255,255,255,0.4);
+            color: #fff;
+        }
+        .recruit-modal-body {
+            position: relative;
+            min-height: 320px;
+            padding: 2rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://img.3dmgame.com/uploads/images/news/20260123/1769128063_397595_jpg_r.jpg');
+            background-size: cover;
+            background-position: center;
+            border-radius: 0 0 2rem 2rem;
+            overflow: hidden;
+        }
+        .recruit-modal-body::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(238, 9, 121, 0.82) 0%, rgba(255, 106, 0, 0.82) 100%);
+        }
+        .recruit-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: #fff;
+            width: 100%;
+        }
+        .recruit-content h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+            letter-spacing: 1px;
+            font-weight: 900;
+        }
+        .recruit-content p {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            margin: 0.2rem 0;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+            font-weight: 600;
+        }
+        .recruit-qq-btn {
+            display: inline-block;
+            margin-top: 1.2rem;
+            padding: 0.8rem 1.6rem;
+            background: #fff;
+            color: #ee0979;
+            border: none;
+            border-radius: 40px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+            cursor: pointer;
+            transition: transform 0.15s;
+        }
+        .recruit-qq-btn:hover { transform: scale(1.05); }
+        .recruit-qq-btn:active { transform: scale(0.97); }
         
         @media (max-width: 768px) {
             body { padding: 0.5rem 0.5rem; }
@@ -355,6 +469,8 @@
                 gap: 10px; 
             }
             .special-btn { width: 100%; padding: 10px 0; font-size: 0.85rem; font-weight: 800; }
+            /* 本轮新增：移动端让"虚拟机游戏合集"占满整行，5 个按钮布局更整齐 */
+            #vbsCollectionBtn { grid-column: 1 / -1; }
             
             .hot-scroll {
                 display: grid;
@@ -462,6 +578,13 @@
                 line-height: 1.1;
                 letter-spacing: 0;
             }
+            
+            /* 本轮新增：招兼职代发模态框移动端适配 */
+            .recruit-modal-container { max-width: 92%; }
+            .recruit-modal-body { min-height: 280px; padding: 1.5rem 1rem; }
+            .recruit-content h2 { font-size: 1.25rem; }
+            .recruit-content p { font-size: 1rem; }
+            .recruit-qq-btn { font-size: 1rem; padding: 0.7rem 1.3rem; }
         }
         
         @media (min-width: 500px) and (max-width: 768px) {
@@ -621,7 +744,7 @@
             .collection-card span { font-size: 0.6rem; line-height: 1.2; }
         }
         
-        /* ===== iOS / iPadOS 专项修复：解决滑动闪屏（本轮改动 1） ===== */
+        /* ===== iOS / iPadOS 专项修复：解决滑动闪屏 ===== */
         @supports (-webkit-touch-callout: none) {
             body::before {
                 position: absolute;
@@ -643,7 +766,8 @@
             .special-btn,
             .pc-btn,
             .voice-btn,
-            .vbs-btn {
+            .vbs-btn,
+            .recruit-btn {
                 animation: none;
             }
             .hot-skeleton {
@@ -700,6 +824,7 @@
             <div class="hot-title">当前热门游戏推荐</div>
             <div class="new-buttons-group">
                 <button class="special-btn switch2-btn" id="switch2CollectionBtn">🕹️ Switch2合集</button>
+                <button class="special-btn recruit-btn" id="recruitBtn"><span>招兼职</span><span>代发</span></button>
                 <button class="special-btn pc-btn" id="pcCollectionBtn">💻 PC移植版合集</button>
                 <button class="special-btn voice-btn" id="voiceCollectionBtn">🎙️ voice38合集</button>
                 <button class="special-btn vbs-btn" id="vbsCollectionBtn">🖥️ 虚拟机游戏合集</button>
@@ -771,6 +896,25 @@
     </div>
 </div>
 
+<!-- 本轮新增：招兼职代发模态框 -->
+<div class="modal-overlay" id="recruitModal">
+    <div class="modal-container recruit-modal-container">
+        <div class="recruit-modal-header">
+            <div class="recruit-title">🎉 招兼职代发</div>
+            <div class="modal-close" id="closeRecruitModalBtn">✕</div>
+        </div>
+        <div class="recruit-modal-body">
+            <div class="recruit-content">
+                <h2>🎉 长期招兼职代发</h2>
+                <p>💰 每天一杯奶茶 💰</p>
+                <p>📈 一个月 300-1000+</p>
+                <p>📱 有意联系 Q2448769316</p>
+                <button class="recruit-qq-btn" id="recruitQQBtn">📋 点击复制 QQ 号</button>
+            </div>
+        </div>
+    </div>
+</div>
+
 <div class="zoom-modal-overlay" id="zoomModal">
     <div class="zoom-modal-container" style="position: relative;">
         <div class="zoom-close" id="closeZoomBtn">✕</div>
@@ -810,7 +954,7 @@
 
     let gameDB = [];
     let dataLoaded = false;
-    let remoteReady = false;   // 本轮新增：区分"兜底数据"和"完整数据"
+    let remoteReady = false;
     let currentUser = null;
     let wishCurrentPage = 1, wishTotalPages = 1, wishTotal = 0;
     let currentMode = 'game';
@@ -1551,6 +1695,34 @@
         document.getElementById('vbsCollectionBtn').addEventListener('click', () => openCollectionModal('vbs'));
         
         document.getElementById('closeCollectionModalBtn').addEventListener('click', closeCollectionModal);
+
+        // 本轮新增：招兼职代发按钮 → 打开模态框
+        const recruitBtn = document.getElementById('recruitBtn');
+        if (recruitBtn) {
+            recruitBtn.addEventListener('click', () => {
+                document.getElementById('recruitModal').classList.add('show');
+            });
+        }
+        const closeRecruitBtn = document.getElementById('closeRecruitModalBtn');
+        if (closeRecruitBtn) {
+            closeRecruitBtn.addEventListener('click', () => {
+                document.getElementById('recruitModal').classList.remove('show');
+            });
+        }
+        const recruitQQBtn = document.getElementById('recruitQQBtn');
+        if (recruitQQBtn) {
+            recruitQQBtn.addEventListener('click', () => {
+                navigator.clipboard.writeText('2448769316')
+                    .then(() => alert('QQ号已复制：2448769316'))
+                    .catch(() => alert('复制失败，请手动记录：2448769316'));
+            });
+        }
+        const recruitModal = document.getElementById('recruitModal');
+        if (recruitModal) {
+            recruitModal.addEventListener('click', (e) => {
+                if (e.target === recruitModal) recruitModal.classList.remove('show');
+            });
+        }
 
         for (const [btnId, config] of Object.entries(toolButtons)) {
             const btn = document.getElementById(btnId);
