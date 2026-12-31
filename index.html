@@ -297,7 +297,6 @@
         .voice-btn { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); animation: pulse-glow-purple 2s infinite; }
         .vbs-btn { background: linear-gradient(135deg, #10b981, #047857); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); animation: pulse-glow-green 2s infinite; }
 
-        /* ===== 本轮新增：招兼职代发按钮 ===== */
         .recruit-btn {
             background: linear-gradient(135deg, #ee0979 0%, #ff6a00 100%);
             color: #fff;
@@ -330,7 +329,6 @@
         
         .zoom-red-notice { color: #ff0000; font-weight: bold; font-size: 0.85rem; margin-top: 12px; padding: 4px 16px; background: rgba(255,255,255,0.85); border-radius: 20px; text-align: center; line-height: 1.4; }
         
-        /* ===== 骨架屏 ===== */
         .hot-skeleton {
             width: 90px;
             height: 90px;
@@ -347,7 +345,6 @@
             100% { background-position: -200% 0; }
         }
         
-        /* ===== 本轮新增：招兼职代发模态框 ===== */
         .recruit-modal-container {
             max-width: 520px;
             padding: 0;
@@ -469,7 +466,6 @@
                 gap: 10px; 
             }
             .special-btn { width: 100%; padding: 10px 0; font-size: 0.85rem; font-weight: 800; }
-            /* 本轮新增：移动端让"虚拟机游戏合集"占满整行，5 个按钮布局更整齐 */
             #vbsCollectionBtn { grid-column: 1 / -1; }
             
             .hot-scroll {
@@ -579,7 +575,6 @@
                 letter-spacing: 0;
             }
             
-            /* 本轮新增：招兼职代发模态框移动端适配 */
             .recruit-modal-container { max-width: 92%; }
             .recruit-modal-body { min-height: 280px; padding: 1.5rem 1rem; }
             .recruit-content h2 { font-size: 1.25rem; }
@@ -744,7 +739,6 @@
             .collection-card span { font-size: 0.6rem; line-height: 1.2; }
         }
         
-        /* ===== iOS / iPadOS 专项修复：解决滑动闪屏 ===== */
         @supports (-webkit-touch-callout: none) {
             body::before {
                 position: absolute;
@@ -896,7 +890,6 @@
     </div>
 </div>
 
-<!-- 本轮新增：招兼职代发模态框 -->
 <div class="modal-overlay" id="recruitModal">
     <div class="modal-container recruit-modal-container">
         <div class="recruit-modal-header">
@@ -965,6 +958,52 @@
     let totalLibraryPages = 1;
     let totalGames = 0;
     const CACHE_GAMES_KEY = 'cached_games_data';
+
+    // 全端兼容复制函数（现代 API + execCommand 降级）
+    function fallbackCopyText(text) {
+        const tempTextarea = document.createElement('textarea');
+        tempTextarea.value = text;
+        tempTextarea.setAttribute('readonly', '');
+        tempTextarea.style.position = 'fixed';
+        tempTextarea.style.top = '0';
+        tempTextarea.style.left = '-9999px';
+        tempTextarea.style.opacity = '0';
+        document.body.appendChild(tempTextarea);
+        let success = false;
+        try {
+            tempTextarea.focus();
+            tempTextarea.select();
+            if (navigator.userAgent.match(/ipad|iphone/i)) {
+                const range = document.createRange();
+                range.selectNodeContents(tempTextarea);
+                const selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+                tempTextarea.setSelectionRange(0, 99999);
+            }
+            success = document.execCommand('copy');
+        } catch (err) {
+            console.error('降级复制失败:', err);
+        } finally {
+            document.body.removeChild(tempTextarea);
+        }
+        return success;
+    }
+
+    function copyTextToClipboard(text) {
+        return new Promise((resolve) => {
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(() => {
+                    resolve(true);
+                }).catch((err) => {
+                    console.warn('Clipboard API 失败，尝试降级方案:', err);
+                    resolve(fallbackCopyText(text));
+                });
+            } else {
+                resolve(fallbackCopyText(text));
+            }
+        });
+    }
 
     function escapeHtml(str) { if (!str) return ''; return str.replace(/[&<>]/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;' }[m])); }
 
@@ -1303,12 +1342,12 @@
         if (title === '🐧 交流群') {
             const qqBox = document.getElementById('qqGroupBox');
             const qqNum = document.getElementById('qqNum')?.innerText || '1064508042';
-            const copyHandler = () => { navigator.clipboard.writeText(qqNum).then(() => alert('QQ群号已复制: ' + qqNum)).catch(() => alert('复制失败')); };
+            const copyHandler = () => { copyTextToClipboard(qqNum).then(ok => alert(ok ? 'QQ群号已复制: ' + qqNum : '复制失败')); };
             if (qqBox) qqBox.addEventListener('click', copyHandler);
         }
         if (title === '💬 反馈问题') {
             const feedbackQQ = document.getElementById('feedbackQQ');
-            if (feedbackQQ) feedbackQQ.addEventListener('click', () => { navigator.clipboard.writeText('1064508042').then(() => alert('QQ群号已复制')).catch(() => alert('复制失败')); });
+            if (feedbackQQ) feedbackQQ.addEventListener('click', () => { copyTextToClipboard('1064508042').then(ok => alert(ok ? 'QQ群号已复制' : '复制失败')); });
         }
         if (title === '🎮 Switch专区') {
             setTimeout(() => {
@@ -1325,7 +1364,7 @@
         }
     }
 
-    function copyLinkToClipboard(link) { if(link) navigator.clipboard.writeText(link).then(() => alert('链接已复制')).catch(() => alert('复制失败')); }
+    function copyLinkToClipboard(link) { if(link) copyTextToClipboard(link).then(ok => alert(ok ? '链接已复制' : '复制失败')); }
     function jumpToLink(link) { if(link) window.open(link, '_blank'); }
     function closeAuthModal() { document.getElementById('authModal').classList.remove('show'); }
 
@@ -1498,7 +1537,6 @@
     async function loadGameData() {
         let usedCache = false;
 
-        // 1) 先尝试读缓存（仅信任比默认数据更多的缓存，防止半截缓存污染）
         try {
             const cachedData = localStorage.getItem(CACHE_GAMES_KEY);
             if (cachedData) {
@@ -1514,7 +1552,6 @@
             }
         } catch(e) { console.warn('读取缓存失败', e); }
 
-        // 2) 默认数据兜底（仅用于首屏不空白；此时 remoteReady 仍为 false → 显示骨架屏）
         if (!gameDB.length && window.__DEFAULT_GAMES__ && window.__DEFAULT_GAMES__.length) {
             gameDB = window.__DEFAULT_GAMES__;
             dataLoaded = true;
@@ -1522,14 +1559,12 @@
             updateTodayUpdateBadge();
         }
 
-        // 3) 拉取远端完整数据
         const timestamp = Date.now();
         const urls = [
             `/games.json?t=${timestamp}`,
             `https://raw.githubusercontent.com/131474/CCLY/main/games.json?t=${timestamp}`
         ];
 
-        // 关键修复：response.ok 为 false 时主动 throw，才能让 any 跳过这个 URL
         const fetchJson = async (url, timeout = 15000) => {
             const controller = new AbortController();
             const timer = setTimeout(() => controller.abort(), timeout);
@@ -1546,7 +1581,6 @@
             }
         };
 
-        // 手写 any，兼容 iOS Safari < 14（不依赖 Promise.any）
         const anyPromise = (promises) => new Promise((resolve, reject) => {
             let remaining = promises.length;
             const errors = [];
@@ -1583,7 +1617,6 @@
             }
         };
 
-        // 4) 失败重试（最多 3 次，指数退避）
         let ok = await tryLoad();
         for (let i = 0; !ok && i < 2; i++) {
             await new Promise(r => setTimeout(r, 2000 * (i + 1)));
@@ -1593,7 +1626,6 @@
         if (!ok && !usedCache) showNetworkWarning();
 
         dataLoaded = true;
-        // 若最终仍无远端数据，取消骨架屏显示兜底数据
         if (!remoteReady) renderHotGames();
     }
 
@@ -1602,7 +1634,6 @@
         const hotScroll = document.getElementById('hotScroll');
         if (!hotSection || !hotScroll) return;
 
-        // 如果远端数据还没准备好，先显示骨架屏，避免用户误以为只有 4 个游戏
         if (!remoteReady) {
             hotSection.style.display = 'block';
             const isMobile = window.innerWidth <= 768;
@@ -1632,7 +1663,6 @@
                 }
             }
             const coverUrl = game.cover || 'https://via.placeholder.com/80x80?text=🎮';
-            // 移动端全部 eager，避免 iOS Safari lazy loading 的"忘记已加载"bug
             const loadingAttr = isMobile ? 'eager' : (idx < 3 ? 'eager' : 'lazy');
             let medalClass = '';
             if (idx === 0) medalClass = ' gold';
@@ -1696,7 +1726,6 @@
         
         document.getElementById('closeCollectionModalBtn').addEventListener('click', closeCollectionModal);
 
-        // 本轮新增：招兼职代发按钮 → 打开模态框
         const recruitBtn = document.getElementById('recruitBtn');
         if (recruitBtn) {
             recruitBtn.addEventListener('click', () => {
@@ -1711,10 +1740,15 @@
         }
         const recruitQQBtn = document.getElementById('recruitQQBtn');
         if (recruitQQBtn) {
-            recruitQQBtn.addEventListener('click', () => {
-                navigator.clipboard.writeText('2448769316')
-                    .then(() => alert('QQ号已复制：2448769316'))
-                    .catch(() => alert('复制失败，请手动记录：2448769316'));
+            recruitQQBtn.addEventListener('click', async () => {
+                const success = await copyTextToClipboard('2448769316');
+                setTimeout(() => {
+                    if (success) {
+                        alert('QQ号已复制：2448769316');
+                    } else {
+                        alert('复制失败，请手动记录：2448769316');
+                    }
+                }, 100);
             });
         }
         const recruitModal = document.getElementById('recruitModal');
