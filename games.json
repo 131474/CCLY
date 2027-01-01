@@ -21,6 +21,28 @@
     "id": 3081
   },
   {
+    "name": "羊蹄山之魂 完整版PC移植版v02.002.000-0.6.0官方中文全DLC",
+    "shortName": "羊蹄山之魂|PC移植版|v02.002",
+    "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20250923/1758623056_735498.png",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/9a00a8eaa447"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VPAFxXXNeC5054N6v2zzOue6A1?pwd=efur"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1S8d8nw9EMPER1tjiKx0PuQ?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2027-01-01T11:24:27.190Z",
+    "id": 3132
+  },
+  {
     "name": "塞尔达传说旷野之息NS2版PC移植版v1.9.0-0.2.2官方中文全DLC 4K240帧",
     "shortName": "塞尔达传说|旷野之息|NS2版|PC移植版|v1.9.0-0.2.2",
     "cover": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180723/1532325862_201691.jpg",
@@ -47223,5 +47245,25 @@
     ],
     "lastChange": "2026-12-29T14:58:39.149Z",
     "id": 3128
+  },
+  {
+    "name": "审判之逝：湮灭的记忆v1.12官方中文全DLC+海藤正治事件部DLC+多国语言包 非虚拟机",
+    "links": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/e41946cce3d8"
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/s/VPAFBk--KuaVINaYNf9Ft3CDA1?pwd=q2z3"
+      },
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1CAanaGi3CpLI8-mlDQoCcQ?pwd=8888",
+        "code": "8888"
+      }
+    ],
+    "lastChange": "2027-01-01T08:05:17.700Z",
+    "id": 3131
   }
 ]
